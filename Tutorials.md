@@ -16,7 +16,8 @@ Instructions for Linux environment: http://processors.wiki.ti.com/index.php/Linu
     1. Leave 'Copy projects into workspace' unchecked
 
 # Build and Upload
-1. Take the OBDH board and a MSP-FET (Logical Programmer), then connect the JTAG header at the OBDH (white wire is VCC). After this, connect the USB wire at the computer
-1. With the source code opened in the CCS, click in the debug button
+1. Connect the OBDH board with a MSP-FET (Logical Programmer) and plug it in the computer
+1. With the project opened in the CCS, click in the Debug button (green bug icon) or press F11
+
 
   
