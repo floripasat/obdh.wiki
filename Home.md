@@ -12,4 +12,4 @@ Visit the [FloripaSat Project site] <https://github.com/floripasat/obdh>
 
 Source code <https://github.com/floripasat/obdh>
 
-![OBDH Board](github.com/floripasat/obdh/blob/master/images/obdh-wiki.png)
+![OBDH Board](https://github.com/floripasat/obdh/blob/master/images/obdh-wiki.png)
