@@ -16,7 +16,7 @@
     * [Interfaces](https://github.com/floripasat/obdh/wiki/External-Connections)
         * [PC104](https://github.com/floripasat/obdh/wiki/External-Connections#pc104-pins)
 
-* [Software](https://github.com/floripasat/obdh/wiki/Software
+* [Software](https://github.com/floripasat/obdh/wiki/Software)
     * [Tasks](https://github.com/floripasat/obdh/wiki/Software#tasks)
     * [Software Diagrams](https://github.com/floripasat/obdh/wiki/Software#software-diagrams)
     * [Code Documentation](https://github.com/floripasat/obdh/wiki/Software#software-reference)
