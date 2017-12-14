@@ -4,9 +4,9 @@
 
 * [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
     * [MCU](https://github.com/floripasat/obdh/wiki/Hardware#mcu)
-    * [Non-Volatile Memory](https://github.com/floripasat/obdh/wiki/Hardware#Non-volatile-memory)
+    * [Non-Volatile Memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
     * [IMU](https://github.com/floripasat/obdh/wiki/Hardware#imu)
-    * [Watchdog Timer](https://github.com/floripasat/obdh/wiki/Hardware#watchdog-timer)
+    * [Watchdog Timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
     * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
     * [Solar Panels interface](https://github.com/floripasat/obdh/wiki/Hardware#solar-panels-interface)
     * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
