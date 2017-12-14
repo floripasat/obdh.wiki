@@ -1,7 +1,7 @@
 The OBDH board is composed by the following main components:
 
 * [MCU](https://github.com/floripasat/obdh/wiki/Hardware#mcu)
-* [Non-Volatile Memory](https://github.com/floripasat/obdh/wiki/Hardware#Non-volatile-memory)
+* [Non-Volatile Memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
 * [IMU](https://github.com/floripasat/obdh/wiki/Hardware#imu)
 * [Voltage Monitor with Watchdog Timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
 * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
@@ -28,10 +28,9 @@ The MCU used in the FloripaSat-I's OBDH is the Texas Instruments' microcontrolle
 
 To retain data the OBDH uses a SD card and memories IC's. The micro SD Socket is the [Molex 5031821852](http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf). The memories are a 128MBit Nor Flash ([IS25LP128-JBLE](www.issi.com/WW/pdf/IS25LP032-064-128.pdf)).
 
-
 ## IMU
 
-The IMU module is composed by two 9 axis inertial measure units for redundant readings. A Invensense [MPU9250](https://store.invensense.com/datasheets/invensense/MPU9250REV1.0.pdf) and a Bosch [BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf).
+The IMU module is composed by two 9 axis inertial measure units for redundant readings. A Invensense [MPU9250](https://store.invensense.com/datasheets/invensense/MPU9250REV1.0.pdf) and a Bosch [BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf). Both of them are connected to MSP430 through an I<sup>2</sup>C bus.
 
 ## Voltage Monitor with Watchdog Timer
 
@@ -41,10 +40,25 @@ Together with the microcontroller there is a External Voltage Monitor with Watch
 
 The current drivers used are two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)). They control the Magnetorquers from [NanoPower P110](http://www.gomspace.com/documents/ds/gs-ds-nanopower-p110-2.5.pdf) Series solar panels according ADCS logic control.
 
-
-
 ## Solar Panels interface
+
+In order to measure the temperature of the solar panels, the OBDH have connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a circuit to measure the solar irradiation intensity through a photodiode present on the solar panels. 
+
 ## Radio interface
+
+To interface the MSP430 with the [NiceRF's  RF4463](http://nicerf.com/product_153_140.html) radio there are 4 pins that compound the SPI bus (MISO, MOSI, SCLK, CSn) and more 4 GPIOs to monitor interruptions, reset the radio and assume other generic functions. The OBDH controls the regulator, located on EPS board, that supply the radio through another GPIO. All this 9 connections are made over the PC104 connector.
+
 ## EPS interface
+
+OBDH is powered by the EPS module, when the energy level is high enough. It is supplied at 3,3 V via PC104 pins. Beyond that, there is an I<sup>2</sup>C bus, also via PC104 pins, to transmit some data generated in EPS to OBDH. This data is stored and part of it is forwarded to send through the Beacon.
+
 ## TTC interface
+
+In order to have a connection between the MCUs of OBDH and TTC, there is 4 GPIOs that compound a full duplex bus.
+
 ## Payloads interface
+
+To interfaces with the payloads, is used the same I<sup>2</sup>C bus that OBDH shares with EPS. The OBDH controls the regulator, located on EPS board, that supply the payloads through GPIOs (1 to each payload).
+
+
+[Bakc to Top](https://github.com/floripasat/obdh/wiki/Hardware#)
