@@ -61,4 +61,4 @@ In order to have a connection between the MCUs of OBDH and TTC, there is 4 GPIOs
 To interfaces with the payloads, is used the same I<sup>2</sup>C bus that OBDH shares with EPS. The OBDH controls the regulator, located on EPS board, that supply the payloads through GPIOs (1 to each payload).
 
 
-[Bakc to Top](https://github.com/floripasat/obdh/wiki/Hardware#)
+[Back to Top](https://github.com/floripasat/obdh/wiki/Hardware#)
