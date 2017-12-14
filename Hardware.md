@@ -42,7 +42,7 @@ The current drivers used are two H-bridges ([DRV8833](http://www.ti.com/lit/ds/s
 
 ## Solar Panels interface
 
-In order to measure the temperature of the solar panels, the OBDH have connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a circuit to measure the solar irradiation intensity through a photodiode present on the solar panels. 
+In order to measure the temperature of the [Gomspace's P110](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx) solar panels, the OBDH have connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a circuit to measure the solar irradiation intensity through a photodiode present on the solar panels. 
 
 ## Radio interface
 
