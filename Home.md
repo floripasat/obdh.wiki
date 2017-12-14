@@ -24,9 +24,9 @@ The FloripaSat OBDH (On-Board Data Handling) is one of the 3 boards developed fo
 
 For more information about OBDH module please see the pages:
 
-[Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
-[Software](https://github.com/floripasat/obdh/wiki/Software)
-[Tutorials](https://github.com/floripasat/obdh/wiki/)
+* [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
+* [Software](https://github.com/floripasat/obdh/wiki/Software)
+* [Tutorials](https://github.com/floripasat/obdh/wiki/)
 
 
 Visit the [FloripaSat Project site] <https://www.floripasat.space>
