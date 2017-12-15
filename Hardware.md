@@ -10,6 +10,8 @@ The OBDH board is composed by the following main components:
 * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
 * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
 * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
+* [Current Sensing](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
+
 
 Central Processing Unit (MCU: CPU + RAM + Program Flash)
 Non Volatile Memory (Mission Data)
@@ -18,7 +20,7 @@ Inertial Measurement Units (IMU)
 Current Sensing (Photodiodes reading and OBDH current consumption)
 Interfaces with external modules (UART, I2C, SPI and GPIO)
 
-
+![OBDH Hardware Topology](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-topology.png)
 
 ## MCU
 
@@ -59,6 +61,10 @@ In order to have a connection between the MCUs of OBDH and TTC, there is 4 GPIOs
 ## Payloads interface
 
 To interfaces with the payloads, is used the same I<sup>2</sup>C bus that OBDH shares with EPS. The OBDH controls the regulator, located on EPS board, that supply the payloads through GPIOs (1 to each payload).
+
+## Current Sensing
+
+The Current Sensing module have three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings. And a Current Sense amplifier ([MAX9934TAUA+](http://www.digikey.com/product-detail/en/maxim-integrated/MAX9934TAUA-/MAX9934TAUA--ND/2239130)) for the OBDH total current consumption.
 
 
 [Back to Top](https://github.com/floripasat/obdh/wiki/Hardware#)
