@@ -3,4 +3,27 @@ The OBDH board has a MSP430 microcontroller that manages the others sub-modules 
 The programming language used is C. All software was developed in the [Code Composer Studio](http://www.ti.com/tool/ccstudio) IDE (a.k.a. CCS). To learn more about how to install and configure CCS go to the [Toolchain Setup](https://github.com/floripasat/obdh/wiki/Toolchain-setup) page.
 
 OBDH module has to do many tasks, such interfacing peripherals and other MCUs, over distinct protocols and time requirements. Because of that, it needs a Real Time Operating System to assure that it will deal with its deadlines, even under a fault in some task routine. The RTOS chosen is [FreeRTOS](http://www.freertos.org/) (v9.0.0), since it is designed for embedded systems and it was already validated in space applications.
-The software was made to have some abstraction layers. This is reached using drivers to manage internal peripherals, such as GPIO, watchdog timers, timers, clocks, USCIs and ADCs.
+
+The software was made to have some abstraction layers. This is reached using drivers to manage internal peripherals, such as GPIO, watchdog timers, timers, clocks, USCIs and ADCs. 
+
+
+
+## Software flow
+1. Setup Hardware
+    1. Watchdog configuration
+    1. Clocks configuration
+    1. Serial Interfaces Configuration (I2C, SPI, UART)
+    1. Other GPIO configuration
+2. Deploy antenna
+3. Create tasks
+    1. Store data
+    1. Ground Communications
+    1. Housekeeping
+    1. Reset Watchdog timers
+    1. IMU interface
+    1. Solar panels interface
+    1. EPS interface
+    1. TTC interface
+    1. Payload 1 interface
+    1. Payload 2 interface
+4. Start scheduler
