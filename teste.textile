@@ -1,0 +1,421 @@
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;border-color:#ccc;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:#ccc;color:#333;background-color:#fff;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:#ccc;color:#333;background-color:#f0f0f0;}
+.tg .tg-d67s{background-color:#ecf4ff;color:#000000;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+.tg .tg-a080{background-color:#9aff99;vertical-align:top}
+.tg .tg-4hfa{background-color:#fffe65;vertical-align:top}
+.tg .tg-9hbo{font-weight:bold;vertical-align:top}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"></th>
+    <th class="tg-yw4l">Subgroup</th>
+    <th class="tg-yw4l">Length [bytes]</th>
+    <th class="tg-yw4l">Byte</th>
+    <th class="tg-yw4l">Description</th>
+    <th class="tg-yw4l">Format</th>
+    <th class="tg-yw4l">Conversion [unit]</th>
+  </tr>
+  <tr>
+    <td class="tg-d67s" rowspan="24">OBDH</td>
+    <td class="tg-d67s">Packet flags</td>
+    <td class="tg-d67s">2</td>
+    <td class="tg-d67s">0 1</td>
+    <td class="tg-d67s">Each bit represents the modules whose data are required<br>Bit 0: system status<br>Bit 1: imu<br>Bit 2: msp sensors<br>Bit 3: systick<br>Bit 4: solar panels<br>Bit 5: radio<br>Bit 6: msp430 adc solar panels<br>Bit 7: msp43 adc<br>Bit 8: battery monitor<br>Bit 9: ads1248<br>Bit A: task scheduler<br>Bit B: transceiver<br>Bit C: payload 1<br>Bit D: payload 2</td>
+    <td class="tg-d67s">16-bit unsigned</td>
+    <td class="tg-d67s">bit-value 0 = subgroup data absent in the packet<br><br>bit-value 1 = subgroup data present in the packet</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s" rowspan="4">OBDH Status</td>
+    <td class="tg-d67s" rowspan="4">6</td>
+    <td class="tg-d67s">0 1 2</td>
+    <td class="tg-d67s">Reset counter</td>
+    <td class="tg-d67s">24-bit unsigned</td>
+    <td class="tg-d67s">VALUE [times]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">3</td>
+    <td class="tg-d67s">Reset cause:<br> 0x00 = No interrupt pending<br> 0x02 = Brownout (BOR) (highest priority)<br> 0x04 = RST/NMI (BOR)<br> 0x06 = PMMSWBOR (BOR)<br> 0x08 = Wakeup from LPMx.5 (BOR)<br> 0x0A = Security violation (BOR)<br> 0x0C = SVSL (POR)<br> 0x0E = SVSH (POR)<br> 0x10 = SVML_OVP (POR)<br> 0x12 = SVMH_OVP (POR)<br> 0x14 = PMMSWPOR (POR)<br> 0x16 = WDT time out (PUC)<br> 0x18 = WDT password violation (PUC)<br> 0x1A = Flash password violation (PUC)<br> 0x1C = Reserved<br> 0x1E = PERF peripheral/configuration area fetch (PUC)<br> 0x20 = PMM password violation (PUC)    22h to 3Eh = Reserved</td>
+    <td class="tg-d67s">8-bit unsigned</td>
+    <td class="tg-d67s">-</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">4</td>
+    <td class="tg-d67s">Clocks fault flags<br>Bit 0: DCO fault<br>Bit 1: XT1 Low-Frequency fault<br>Bit 2: XT1 High-Frequency fault<br>Bit 3: XT2 fault</td>
+    <td class="tg-d67s">8-bit unsigned</td>
+    <td class="tg-d67s">bit-value 0 = no clock fault<br><br>bit-value 1 = clock fault</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">5</td>
+    <td class="tg-d67s">Test Modules flags<br>Bit 0: EPS<br>Bit 1: Payload 1<br>Bit 2: Payload 2<br>Bit 3: uSD<br>Bit 4: IMU<br>Bit 5: Antenna system</td>
+    <td class="tg-d67s">8-bit unsigned</td>
+    <td class="tg-d67s">bit-value 0 = communication with module NOT working<br><br>bit-value 1 = communication with module working</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s" rowspan="12">IMU</td>
+    <td class="tg-d67s" rowspan="12">24</td>
+    <td class="tg-d67s">0 1</td>
+    <td class="tg-d67s">X-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">2 3</td>
+    <td class="tg-d67s">Y-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">4 5</td>
+    <td class="tg-d67s">Z-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">6 7</td>
+    <td class="tg-d67s">X-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">8 9</td>
+    <td class="tg-d67s">Y-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">10 11</td>
+    <td class="tg-d67s">Z-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">12 13</td>
+    <td class="tg-d67s">X-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">14 15</td>
+    <td class="tg-d67s">Y-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">16 17</td>
+    <td class="tg-d67s">Z-axis accelerometer</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 16) / 32768) [G m/s²], where G is the Earth's gravity acceleration</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">18 19</td>
+    <td class="tg-d67s">X-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">20 21</td>
+    <td class="tg-d67s">Y-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">22 23</td>
+    <td class="tg-d67s">Z-axis gyroscope</td>
+    <td class="tg-d67s">16-bit signed</td>
+    <td class="tg-d67s">(VALUE * 250) / 32768) [deg/s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s" rowspan="3">OBDH Misc</td>
+    <td class="tg-d67s" rowspan="3">6</td>
+    <td class="tg-d67s">0 1</td>
+    <td class="tg-d67s">MSP internal temperature sensor</td>
+    <td class="tg-d67s">12-bit unsigned</td>
+    <td class="tg-d67s">( (VALUE * 2 - CAL1) * 55) / (CAL2 - CAL1) + 30.0 [ºC]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">2 3</td>
+    <td class="tg-d67s">Supply voltage</td>
+    <td class="tg-d67s">12-bit unsigned</td>
+    <td class="tg-d67s">(VALUE * 2 * 3) / 4095 [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">4 5</td>
+    <td class="tg-d67s">Supply current</td>
+    <td class="tg-d67s">12-bit unsigned</td>
+    <td class="tg-d67s">(1000 * VALUE * 3) / (4095 * 0.05 * 0.025 * 20000) [mA]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s" rowspan="2">OBDH time</td>
+    <td class="tg-d67s" rowspan="2">4</td>
+    <td class="tg-d67s">0</td>
+    <td class="tg-d67s">Seconds of system time, clear in a reset - 1-byte counter</td>
+    <td class="tg-d67s">8-bit unsigned</td>
+    <td class="tg-d67s">VALUE [s]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">1 2 3</td>
+    <td class="tg-d67s">System up time, in minutes, since deployed (and OBDH is on) - 3-bytes counter</td>
+    <td class="tg-d67s">24-bit unsigned</td>
+    <td class="tg-d67s">VALUE [min]</td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">Solar Panels sensors</td>
+    <td class="tg-d67s">12</td>
+    <td class="tg-d67s">-</td>
+    <td class="tg-d67s">3 solar panels with a sun sensor and a temperature sensor (2 bytes each). (2+2) * 3  = 12</td>
+    <td class="tg-d67s"></td>
+    <td class="tg-d67s"></td>
+  </tr>
+  <tr>
+    <td class="tg-d67s">Main radio</td>
+    <td class="tg-d67s">17</td>
+    <td class="tg-d67s">-</td>
+    <td class="tg-d67s">Last 5 received commands and data by uplink (a telecommand has 16 bytes each) + radio RSSI (1 byte for each packet)</td>
+    <td class="tg-d67s"></td>
+    <td class="tg-d67s"></td>
+  </tr>
+  <tr>
+    <td class="tg-a080" rowspan="34">EPS</td>
+    <td class="tg-a080" rowspan="9">Solar Panels</td>
+    <td class="tg-a080" rowspan="9">18</td>
+    <td class="tg-a080">0 1</td>
+    <td class="tg-a080">ADC solar panel -Y current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">2 3</td>
+    <td class="tg-a080">ADC solar panel +X current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">4 5</td>
+    <td class="tg-a080">ADC solar panel -X current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">6 7</td>
+    <td class="tg-a080">ADC solar panel +Z current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">8 9</td>
+    <td class="tg-a080">ADC solar panel -Z current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">10 11</td>
+    <td class="tg-a080">ADC solar panel +Y current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,05 * 0,025 * 3300) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">12 13</td>
+    <td class="tg-a080">ADC solar panels -Y +X voltage</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095) * (100 *10^3 + 93,1 *10^3) / (100 * 10^3) [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">14 15</td>
+    <td class="tg-a080">ADC solar panels -X +Z voltage</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095) * (100 *10^3 + 93,1 *10^3) / (100 * 10^3) [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">16 17</td>
+    <td class="tg-a080">ADC solar panels -Z +Y voltage</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095) * (100 *10^3 + 93,1 *10^3) / (100 * 10^3) [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080" rowspan="4">EPS Misc</td>
+    <td class="tg-a080" rowspan="4">8</td>
+    <td class="tg-a080">0 1</td>
+    <td class="tg-a080">ADC boost output voltage</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095) * (300 *10^3 + 100 *10^3) / (100 * 10^3) [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">2 3</td>
+    <td class="tg-a080">ADC main power bus voltage</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095) * (300 *10^3 + 100 *10^3) / (100 * 10^3) [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">4 5</td>
+    <td class="tg-a080">ADC beacon/eps current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (2,5 / 4095)  * (1 /( 0,075 * 0,025 * 4020) ) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">6 7</td>
+    <td class="tg-a080">ADC internal temperature sensor</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">(VALUE * (2,5 / 4095)  - 0,680) * 70 / 0,170 [ºC]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080" rowspan="13">Battery Monitor</td>
+    <td class="tg-a080" rowspan="13">21</td>
+    <td class="tg-a080">0 1</td>
+    <td class="tg-a080">Battery average current</td>
+    <td class="tg-a080">16-bit signed</td>
+    <td class="tg-a080">VALUE * (1,5625 * 10^-6 / 0,01) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">2 3</td>
+    <td class="tg-a080">Battery monitor temperature</td>
+    <td class="tg-a080">16-bit signed</td>
+    <td class="tg-a080">VALUE * 0,125 / 32 [ºC]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">4 5</td>
+    <td class="tg-a080">Battery 1 voltage</td>
+    <td class="tg-a080">16-bit signed</td>
+    <td class="tg-a080">(VALUE / 32) * 4,883 * 10^-3 [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">6 7</td>
+    <td class="tg-a080">Battery 2 voltage</td>
+    <td class="tg-a080">16-bit signed</td>
+    <td class="tg-a080">(VALUE / 32) * 4,883 * 10^-3 [V]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">8 9</td>
+    <td class="tg-a080">Battery current </td>
+    <td class="tg-a080">16-bit signed</td>
+    <td class="tg-a080">VALUE * (1,5625 * 10^-6 / 0,01) [A]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">10 11</td>
+    <td class="tg-a080">Battery accumulated current</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * (6,25 * 10^-6 / 0,01) [Ah]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">12</td>
+    <td class="tg-a080">Protection registerBit 0: discharge-enable bitBit 1: charge-enable bitBit 2: discharge control flagBit 3: charge control flagBit 4 - Bit 7: Reserved</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080">-</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">13</td>
+    <td class="tg-a080">Status registerBit 0 - Bit 3: ReservedBit 4: leam flagBit 5: standby-empty flagBit 6: active-empty flagBit 7: charge termination flag</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080">-</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">14</td>
+    <td class="tg-a080">Cycle counter register</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080">VALUE * 2 [cycles]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">15 16</td>
+    <td class="tg-a080">Remaining active absolute capacity register</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * 1,6 [mAh]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">17 18</td>
+    <td class="tg-a080">Remaining standby absolute capacity register</td>
+    <td class="tg-a080">16-bit unsigned</td>
+    <td class="tg-a080">VALUE * 1,6 [mAh]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">19</td>
+    <td class="tg-a080">Remaining active relative capacity</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080">VALUE [%]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">20</td>
+    <td class="tg-a080">Remaining standby relative capacity</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080">VALUE [%]</td>
+  </tr>
+  <tr>
+    <td class="tg-a080" rowspan="7">Temperatures</td>
+    <td class="tg-a080" rowspan="7">21</td>
+    <td class="tg-a080">0 1 2</td>
+    <td class="tg-a080">ADS1248 - RTD 1 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">3 4 5</td>
+    <td class="tg-a080">ADS1248 - RTD 2 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">6 7 8</td>
+    <td class="tg-a080">ADS1248 - RTD 3 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">9 10 11</td>
+    <td class="tg-a080">ADS1248 - RTD 4 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">12 13 14</td>
+    <td class="tg-a080">ADS1248 - RTD 5 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">15 16 17</td>
+    <td class="tg-a080">ADS1248 - RTD 6 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">18 19 20</td>
+    <td class="tg-a080">ADS1248 - RTD 7 measurement</td>
+    <td class="tg-a080">24-bit signed</td>
+    <td class="tg-a080">( (VALUE * ( 1,65 * 2 / 2^24) * 10^3) - 1000 ) * 1/3,85</td>
+  </tr>
+  <tr>
+    <td class="tg-a080">Task Scheduler</td>
+    <td class="tg-a080">1</td>
+    <td class="tg-a080"></td>
+    <td class="tg-a080">EPS status - 1 byte</td>
+    <td class="tg-a080">8-bit unsigned</td>
+    <td class="tg-a080"></td>
+  </tr>
+  <tr>
+    <td class="tg-4hfa" rowspan="2">Payloads</td>
+    <td class="tg-4hfa">Joinville</td>
+    <td class="tg-4hfa">7</td>
+    <td class="tg-4hfa"></td>
+    <td class="tg-4hfa">Voltage on the thermoeletric generator with/without load and energy stored on the last 3 minutes (7 bytes total)</td>
+    <td class="tg-4hfa"></td>
+    <td class="tg-4hfa"></td>
+  </tr>
+  <tr>
+    <td class="tg-4hfa">Australia</td>
+    <td class="tg-4hfa">40</td>
+    <td class="tg-4hfa"></td>
+    <td class="tg-4hfa">"RUSH is an I2C slave</td>
+    <td class="tg-4hfa">the master (OBC) must request them periodically. While the RUSH experiment is running (initiated by the OBC)</td>
+    <td class="tg-4hfa">the RUSH board internally logs data from the experiment</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l"></td>
+    <td class="tg-9hbo">TOTAL</td>
+    <td class="tg-9hbo">187</td>
+    <td class="tg-9hbo">bytes</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+</table>
