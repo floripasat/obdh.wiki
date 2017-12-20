@@ -27,3 +27,13 @@ The software was made to have some abstraction layers. This is reached using dri
     1. Payload 1 interface
     1. Payload 2 interface
 4. Start scheduler
+
+
+![OBDH Software Topology](https://github.com/floripasat/obdh/blob/master/images/obdh_software_topology.png)
+
+
+## Tasks
+
+## Software Diagrams
+
+## Software Reference
