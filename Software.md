@@ -12,7 +12,7 @@ The software was made to have some abstraction layers. This is reached using dri
 1. Setup Hardware
     1. Watchdog configuration
     1. Clocks configuration
-    1. Serial Interfaces Configuration (I2C, SPI, UART)
+    1. Serial Interfaces Configuration (I<sup>2</sup>C, SPI, UART)
     1. Other GPIO configuration
 2. Deploy antenna
 3. Create tasks
