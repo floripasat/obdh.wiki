@@ -7,8 +7,8 @@ The OBDH has a total of 13 connectors:
 * 3 for debug purpose (1 SPI, 1 I<sup>2</sup>C and 1 UART)
 * 1 for the JTAG programming interface
 
-The connectors are highlighted in the image below
+The connectors are highlighted in the image below:
 
-![OBDH external connections](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_external_connections.png)
+![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_external_connections.png)
 
 
