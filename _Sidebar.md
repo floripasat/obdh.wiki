@@ -13,7 +13,7 @@
     * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
     * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
     * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
-    * [External Interfaces](https://github.com/floripasat/obdh/wiki/External-Connections)
+    * [External connections](https://github.com/floripasat/obdh/wiki/External-Connections)
 
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
     * [Tasks](https://github.com/floripasat/obdh/wiki/Software#tasks)
