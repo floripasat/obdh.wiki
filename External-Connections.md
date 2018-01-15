@@ -1,5 +1,5 @@
 The OBDH has a total of 13 connectors:
-* 1 for the (PC104 interface)[https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution]
+* 1 for the [PC104 interface](https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution)
 * 3 for solar panels (only the 3 that have magnetorquers, 1 of each axis)
 * 1 for the Antenna Deployer
 * 1 three way jumper to select the power supply source (PC104 or JTAG)
