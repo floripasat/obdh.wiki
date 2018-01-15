@@ -37,7 +37,9 @@ The current drivers used are two H-bridges ([DRV8833](http://www.ti.com/lit/ds/s
 ## Solar Panels interface
 
 In order to measure the temperature of the [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx), the OBDH has connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a [circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing) to measure the solar irradiation intensity through a photodiode present on the solar panels. The image below show the connections of each solar panel:
+
 ![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_solar_panels_connector.png)
+
 | **Pin Number** | **Name** | **Description**                |
 |--------|------------------|--------------------------------|
 | 1      | MAGNETORQUER_A0  | Magnetorquer Connection 0      |
