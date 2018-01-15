@@ -13,8 +13,7 @@
     * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
     * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
     * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
-    * [Interfaces](https://github.com/floripasat/obdh/wiki/External-Connections)
-        * [PC104](https://github.com/floripasat/obdh/wiki/External-Connections#pc104-pins)
+    * [External Interfaces](https://github.com/floripasat/obdh/wiki/External-Connections)
 
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
     * [Tasks](https://github.com/floripasat/obdh/wiki/Software#tasks)
