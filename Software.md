@@ -33,11 +33,27 @@ The software was made to have some abstraction layers. This is reached using dri
 4. Start scheduler
 
 # Boot
+After each reset, the Boot code will run. Until this point, none GPIO could be used, the clock is the default internal clock (1 MHz) and none task will be running. The next sections presents the functions present in the Boot.
 
 ## Setup Hardware
 
 ### Watchdog configuration
+
+In this function, the internal and external watchdog timers are setup. The watchdog timeouts are:
+* Internal: 16 seconds (defined in software);
+* External: 1.6 seconds (defined in hardware).
+
 ### Clocks configuration
+
+The MSP430x6xx family has 3 system clocks: Master Clock (MCLK), Subsytem Master Clock (SMCLK) and Auxiliary Clock (ACLK). Sets the core voltage of the MSP430 to match the desired operation clock. Enable the 2 external crystals (XT1 and XT2). Setup the internal oscillator (DCO). Test if the XT1, XT2 and DCO are working fine. The table below shows the configuration of the 3 system clocks:
+
+| Clock Name | Clock Source     | Alternative Clock Source  | Prescaler | Clock Frequency |
+|:----------:|------------------|---------------------------|:---------:|-----------------|
+|    MCLK    | XT2 (32 MHz)     | DCO (32 MHz)              |     2     | 16 MHz          |
+|    SMCLK   | XT2 (32 MHz)     | DCO (32 MHz)              |     2     | 16 MHz          |
+|    ACLK    | XT1 (32,768 KHz) | REFO (32,768 KHZ)         |     1     | 32,768 KHz      |
+
+
 ### Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
 ### ADC configuration
 ### Other GPIO configuration
@@ -98,4 +114,4 @@ Read the solar panels sensors over a SPI interface. Each solar panel (there are 
 
 # Software Reference
 
-<insert link to site/doxygen>
+<insert link to site-doxygen>
