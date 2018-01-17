@@ -55,11 +55,35 @@ The MSP430x6xx family has 3 system clocks: Master Clock (MCLK), Subsytem Master 
 
 
 ### Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
+
+#### I<sup>2</sup>C
+|                  | MSP430 Interface | Clock Source | Mode   | Prescaler | Data Rate | Connect with              |
+|:----------------:|:----------------:|:------------:|--------|:---------:|-----------|---------------------------|
+| I<sup>2</sup>C_0 |      USCI_B0     |     SMCLK    | Master |    160    | 100 kbps  | EPS, Payloads             |
+| I<sup>2</sup>C_1 |      USCI_B1     |     SMCLK    | Master |    160    | 100 kbps  | IMUs                      |
+| I<sup>2</sup>C_2 |      USCI_B2     |     SMCLK    | Master |    160    | 100 kbps  | Antenna Deployment System |
+
+#### SPI
+
+|       | MSP430 Interface | Clock Source | Mode                                               | Prescaler | Data Rate | Connect with      |
+|:-----:|:----------------:|:------------:|----------------------------------------------------|:---------:|-----------|-------------------|
+| SPI_0 |      USCI_A0     |     SMCLK    | Master, 8-bit, Phase high, Polarity low, MSB first |     40    | 400 kbps  | Main Radio        |
+| SPI_1 |      USCI_A1     |     SMCLK    | Master, 8-bit, Phase high, Polarity low, MSB first |     40    | 400 kbps  | SD card, Memories |
+| SSPI  | Made in Software |              | Master, 8-bit, Phase low, Polarity low, MSB first  |           | 50 kbps   | Beacon MCU        |
+
+#### UART
+
+|        | MSP430 Interface | Clock Source | Mode                            | Data rate |
+|:------:|:----------------:|:------------:|---------------------------------|-----------|
+| UART_0 |      USCI_A2     |     SMCLK    | 8-bit, Parity=none, stop bits=1 | 9600 bps  |
+
 ### ADC configuration
 ### Other GPIO configuration
 
 ##  Update the reset counter and reset cause
 ##  Restore the time counter
+
+# Deploy Antenna
 
 # Operating System
 
