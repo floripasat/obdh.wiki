@@ -8,13 +8,16 @@ The software was made to have some abstraction layers. This is reached using dri
 
 ![OBDH Software Topology](https://github.com/floripasat/obdh/blob/master/images/obdh_software_topology.png)
 
-
-## Software flow
-1. Setup Hardware
-    1. Watchdog configuration
-    1. Clocks configuration
-    1. Serial Interfaces Configuration (I<sup>2</sup>C, SPI, UART)
-    1. Other GPIO configuration
+# Software flow
+1. Boot
+    1. Setup Hardware
+        1. Watchdog configuration
+        1. Clocks configuration
+        1. Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
+        1. ADC configuration
+        1. Other GPIO configuration
+    1. Update the reset counter and reset cause
+    1. Restore the time counter
 2. Deploy antenna
 3. Create tasks
     1. Store data
@@ -29,24 +32,36 @@ The software was made to have some abstraction layers. This is reached using dri
     1. Payload 2 interface
 4. Start scheduler
 
+# Boot
 
-## Operating System
+## Setup Hardware
 
-FreeRTOS task scheduler can be setup to work in preemptive or cooperative mode. For OBDH, the preemptive mode was chosen. In preemptive mode a task can be interrupted in the middle of it execution, because a OS event, for instance. In cooperative mode a task just leave the processor when it finishes it execution. Other way is if a task request to leave the processor. "Leave the processor" means stop to use it, which let it free to another tasks. When the processor is free, the next task to use it is the next in a queue, ordered by its priorities. So, the most important tasks may be at the beginning of the queue. This allows us to overweight the mandatory jobs, to assure that a fault in a less relevant task do not compromise the mission. When a task be ready again to executes, it is putted in the queue, according its priority.
+### Watchdog configuration
+### Clocks configuration
+### Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
+### ADC configuration
+### Other GPIO configuration
 
-## Tasks
+##  Update the reset counter and reset cause
+##  Restore the time counter
+
+# Operating System
+
+FreeRTOS task scheduler can be setup to work in preemptive or cooperative mode. For OBDH, the preemptive mode was chosen. In preemptive mode a task can be interrupted in the middle of it execution, because of an OS event, for instance. In cooperative mode a task just leave the processor when it finishes it execution. Other way is if a task request to leave the processor. "Leave the processor" means stop to use it, which let it free to another tasks. When the processor is free, the next task to use it is the next in a queue, ordered by its priorities. So, the most important tasks may be at the beginning of the queue. This allows us to overweight the mandatory jobs, to assure that a fault in a less relevant task do not compromise the mission. When a task be ready again to executes, it is putted in the queue, according its priority.
+
+# Tasks
 
 The next subsections describe the functionality and behavior of each OBDH's task. They are arranged in order of priority, in the RTOS context, from highest to lowest.
 
-### Reset Watchdog timers
+## Reset Watchdog timers
 
 A strategy to avoid a deadlock (software lock in some code stretch) 2 watchdog is used: 1 internal and 1 external. This task will run periodically and reset the watchdog timers, so, if a lock occurs, the timer reset will not happen, the counter will overflow and the watchdog will reset the MCU. There are 2 watchdog to bring redundancy for the system.
 
-### Ground Communications
+## Ground Communications
 
 Handle the ground-space communications. To transmit, assemble the data (sensors data, current time, reset events, received messages, peripheral status, among others) and send, over SPI protocol, to the radio transceiver. In a reception, decodes the payload of the packet, verify its authenticity and operates according the received command.
 
-### Housekeeping
+## Housekeeping
 
 This task is responsible to maintain the proper functioning of the OBDH. Its functions are listed below:
 * Read the MSP's internal sensors. The internal temperature sensor, the supply voltage and the current consumption is read over the internal ADC;
@@ -55,26 +70,32 @@ This task is responsible to maintain the proper functioning of the OBDH. Its fun
 * Count the time to return to Normal Mode after receiving a Shutdown Command;
 * Do a periodic reset (every 12 hours).
 
-### Store data
+## Store data
 
 To avoid that a reset causes lost of data, the data persistence is made on a non-volatile memory. Then (in Ground Communications task) this data could be sent over downlink. The connection with the non-volatile memory is over a SPI interface. This task read the data sent from other tasks over message queues. 
 
-### EPS interface
+## EPS interface
 
 This task is responsible to trade messages with the EPS module. This communication is done over I<sup>2</sup>C protocol. The purpose of this message could be: sensors data trading, notify to each other about its current status, do handshaking about some necessary shutdown, among others integration commands.
 
-### Beacon interface
+## Beacon interface
 
 This task is responsible to trade messages with the Beacon module. This communication is done over SPI protocol, implemented in software. The purpose of the messages could be: send some data to be transmitted along Beacon signal, warn Beacon MCU about a Shutdown command or request antenna usage.
 
-### IMU interface
+## IMU interface
 
 Read the 2 on-board IMUs. Each IMU has a 3-axis Accelerometer, 3-axis Gyroscope, 3-axis Magnetometer and 1 temperature sensor. This data is necessary to allow the Attitude Control in ADCS module. The both IMU are in an I<sup>2</sup>C bus.
 
-### Solar panels interface
+## Solar panels interface
 
 Read the solar panels sensors over a SPI interface. Each solar panel (there are 3 interfaces at all) have an 1-axis gyroscope, a sun sensor and a temperature sensor.
 
-## Software Diagrams
+# Software Diagrams
 
-## Software Reference
+<insert main flowchart>
+
+<insert a flowchart for each task>
+
+# Software Reference
+
+<insert link to site/doxygen>
