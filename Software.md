@@ -88,7 +88,7 @@ The table below shows the configuration of the UART interface:
 
 ### ADC configuration
 
-To use the Analog-to-Digital Converter (ADC) it is necessary to setup the voltage references. As positive reference is used a [Low Noise Voltage Reference IC](http://www.ti.com/product/REF5030A-Q1), suppling 3.0V. As negative reference, the ground (0V) is used. The respective channels of ADC connected in the sensors are showed in the table below:
+To use the Analog-to-Digital Converter (ADC) it is necessary to setup the voltage references. As positive reference is used a [Low Noise Voltage Reference IC](http://www.ti.com/product/REF5030A-Q1), suppling 3.0V. As negative reference, the ground (0V) is used. The respective ADC channels connected to the sensors are shown in the table below:
 
 | Sensor              | Channel | Acquisition circuit                  |
 |---------------------|:-------:|-------------------------------------|
@@ -100,9 +100,14 @@ To use the Analog-to-Digital Converter (ADC) it is necessary to setup the voltag
 | MSP430 Temperature  |    10   | MSP430 internal sensor              |
 
 ### Other GPIO configuration
+To assure that some modules will be shutdown after a startup sequence, some GPIOs, connected to main radio and microSD, for instance, are setup.
 
 ##  Update the reset counter and reset cause
+The OBDH has a reset counter, in a way to know when a reset occurs, how many frequent they happen and what is it cause. This is useful to analyze the behavior of the system during different conditions and the efficiency of the fault tolerance methods.
+
 ##  Restore the time counter
+Since resets are expected in the lifetime of any satellite, it is necessary to count the time continuously regardless of any event. The counter is stored in a non-volatile-memory at each minute, so the error after a reset is no more than 1 minute. This function reads the memory and restore the counter to the proper variable.
+
 
 # Deploy Antenna
 
