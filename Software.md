@@ -56,28 +56,49 @@ The MSP430x6xx family has 3 system clocks: Master Clock (MCLK), Subsytem Master 
 
 ### Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
 
+The MSP430x6xx family has 6 Universal Serial Communication Interfaces (USCIs), in hardware, that can be setup to operate as I<sup>2</sup>C, SPI or UART interfaces. Besides that, there is a software implementation of the SPI protocol , allowing to use 1 USCI for something else.
+
 #### I<sup>2</sup>C
-|                  | MSP430 Interface | Clock Source | Mode   | Prescaler | Data Rate | Connect with              |
-|:----------------:|:----------------:|:------------:|--------|:---------:|-----------|---------------------------|
-| I<sup>2</sup>C_0 |      USCI_B0     |     SMCLK    | Master |    160    | 100 kbps  | EPS, Payloads             |
-| I<sup>2</sup>C_1 |      USCI_B1     |     SMCLK    | Master |    160    | 100 kbps  | IMUs                      |
-| I<sup>2</sup>C_2 |      USCI_B2     |     SMCLK    | Master |    160    | 100 kbps  | Antenna Deployment System |
+
+The table below shows the configuration of the 3 I<sup>2</sup>C interfaces:
+
+|                 | MSP430 Interface | Clock Source | Mode | Slave Address Length | Prescaler | Data Rate | Connect with           |
+|:----------------:|:--------:|:------:|--------|:-------:|:-----:|-----------|-----------------|
+| I<sup>2</sup>C_0 |  USCI_B0 |  SMCLK | Master | 7 bits  |  160  | 100 kbps  | EPS, Payloads             |
+| I<sup>2</sup>C_1 |  USCI_B1 |  SMCLK | Master | 7 bits  |  160  | 100 kbps  | IMUs                      |
+| I<sup>2</sup>C_2 |  USCI_B2 |  SMCLK | Master | 7 bits  |  160  | 100 kbps  | Antenna Deployment System |
 
 #### SPI
 
-|       | MSP430 Interface | Clock Source | Mode                                               | Prescaler | Data Rate | Connect with      |
-|:-----:|:----------------:|:------------:|----------------------------------------------------|:---------:|-----------|-------------------|
-| SPI_0 |      USCI_A0     |     SMCLK    | Master, 8-bit, Phase high, Polarity low, MSB first |     40    | 400 kbps  | Main Radio        |
-| SPI_1 |      USCI_A1     |     SMCLK    | Master, 8-bit, Phase high, Polarity low, MSB first |     40    | 400 kbps  | SD card, Memories |
-| SSPI  | Made in Software |              | Master, 8-bit, Phase low, Polarity low, MSB first  |           | 50 kbps   | Beacon MCU        |
+The table below shows the configuration of the 3 SPI (2 using specific hardware and 1 using software) interfaces:
+
+|       | MSP430 Interface | Clock Source | Mode   | Length | Phase | Polarity | Endianness | Prescaler | Data Rate | Connect with      |
+|:-----:|:----------------:|:-------:|--------|:------:|:-----:|:--------:|:----------:|:---------:|-----------|-------------------|
+| SPI_0 |      USCI_A0     |  SMCLK  | Master |  8 bits |  High |    Low   |     MSB    |     40    | 400 kbps  | Main Radio        |
+| SPI_1 |      USCI_A1     |  SMCLK  | Master |  8 bits |  High |    Low   |     MSB    |     40    | 400 kbps  | SD card, Memories |
+|  SSPI | Made in Software |         | Master |  8 bits |  Low  |    Low   |     MSB    |           | 50 kbps   | Beacon MCU        |
 
 #### UART
 
-|        | MSP430 Interface | Clock Source | Mode                            | Data rate |
-|:------:|:----------------:|:------------:|---------------------------------|-----------|
-| UART_0 |      USCI_A2     |     SMCLK    | 8-bit, Parity=none, stop bits=1 | 9600 bps  |
+The table below shows the configuration of the UART interface:
+
+|        | MSP430 Interface | Clock Source | Data bits | Stop bits | Parity | Data rate |
+|:------:|:----------------:|:------------:|:---------:|:---------:|:------:|:---------:|
+| UART_0 |      USCI_A2     |     SMCLK    |     8     |     1     |  None  |  9600 bps |
 
 ### ADC configuration
+
+To use the Analog-to-Digital Converter (ADC) it is necessary to setup the voltage references. As positive reference is used a [Low Noise Voltage Reference IC](http://www.ti.com/product/REF5030A-Q1), suppling 3.0V. As negative reference, the ground (0V) is used. The respective channels of ADC connected in the sensors are showed in the table below:
+
+| Sensor              | Channel | Acquisition circuit                  |
+|---------------------|:-------:|-------------------------------------|
+| +X-face Sun Sensor  |    0    | Photodiode (in solar panel) + OpAmp |
+| +Y-face Sun Sensor  |    1    | Photodiode (in solar panel) + OpAmp |
+| +Z-face Sun Sensor  |    2    | Photodiode (in solar panel) + OpAmp |
+| OBDH Current        |    3    | Shunt resistor + OpAmp              |
+| OBDH Supply Voltage |    4    | Voltage resistor (1/2) + OpAmp      |
+| MSP430 Temperature  |    10   | MSP430 internal sensor              |
+
 ### Other GPIO configuration
 
 ##  Update the reset counter and reset cause
