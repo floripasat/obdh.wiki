@@ -10,5 +10,5 @@ The OBDH has a total of 13 connectors:
 The connectors are highlighted in the image below:
 
 ![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_external_connections.png)
-
+![PC104](https://github.com/floripasat/obdh/blob/master/images/OBDH%20-%20PC104.svg)
 
