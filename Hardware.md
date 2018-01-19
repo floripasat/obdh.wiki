@@ -14,6 +14,8 @@ The OBDH board is composed by the following main components:
 
 ![OBDH Hardware Topology](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-topology.png)
 
+![OBDH submodules](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-modules.svg)
+
 ## MCU
 
 The MCU used in the FloripaSat-I's OBDH is the Texas Instruments' microcontroller [MSP430F6659IPZ](http://www.ti.com/product/MSP430F6659). The family MSP430 is a 16-bit RISC architecture designed for low power consumption. It contains ADC with 12-bit resolution, six universal serial communication interfaces (set as: three I<sup>2</sup>C, two SPI and one UART), 16-bit timers and up to 74 I/O pins. The operating clock of the OBDH module is 16 MHz. The software description can be seen [here](https://github.com/floripasat/obdh/wiki/Software). There is also a Voltage Reference IC ([REF5030A-Q1](http://www.ti.com/product/REF5030A-Q1)) to ensure a clean reference for the ADC readings.
