@@ -10,5 +10,10 @@ The OBDH has a total of 13 connectors:
 The connectors are highlighted in the image below:
 
 ![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_external_connections.png)
+
+
+# PC104
+[PC104](https://pc104.org/hardware-specifications/pc104/) is a bus standard for embedded systems. It specifies dimensions, number of pins, location of holes, electrical characteristics, etc. The OBDH connections over PC104 interface is shown in the figure below:
+
 ![PC104](https://github.com/floripasat/obdh/blob/master/images/OBDH%20-%20PC104.svg)
 
