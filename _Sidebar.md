@@ -14,6 +14,7 @@
     * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
     * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
     * [Current sensing circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
+    * [Power analisys](https://github.com/floripasat/obdh/wiki/Hardware#power-analisys)
     * [External connections](https://github.com/floripasat/obdh/wiki/External-Connections)
 
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
