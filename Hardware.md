@@ -1,16 +1,16 @@
 The OBDH board is composed by the following main components:
 
 * [MCU](https://github.com/floripasat/obdh/wiki/Hardware#mcu)
-* [Non-Volatile Memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
+* [Non-volatile memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
 * [IMU](https://github.com/floripasat/obdh/wiki/Hardware#imu)
-* [Voltage Monitor with Watchdog Timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
+* [Voltage monitor with watchdog timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
 * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
-* [Solar Panels interface](https://github.com/floripasat/obdh/wiki/Hardware#solar-panels-interface)
+* [Solar panels interface](https://github.com/floripasat/obdh/wiki/Hardware#solar-panels-interface)
 * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
 * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
 * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
 * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
-* [Current Sensing](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
+* [Current sensing circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
 
 ![OBDH Hardware Topology](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-topology.png)
 
