@@ -17,3 +17,86 @@ The connectors are highlighted in the image below:
 
 ![PC104](https://github.com/floripasat/obdh/blob/master/images/OBDH%20-%20PC104.svg)
 
+# Solar Panels
+
+# Antenna Deployer
+
+![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/antenna_connector.png)
+
+| Number | Name               | Description                            |
+|:------:|--------------------|----------------------------------------|
+|    1   | VCC_3V3_Deployment | 3v3 voltage source                     |
+|    2   | VCC_3V3_Deployment | 3v3 voltage source                     |
+|    3   | I2C2_SDA           | Antenna serial data line               |
+|    4   | I2C2_SCL           | Antenna Serial clock line              |
+|    5   | ANTENNA_DEBUG      | Extra GPIO for antenna microcontroller |
+|    6   | GND                | Ground                                 |
+
+# Jumper power supply source
+
+![Jumper Power Supply](https://github.com/floripasat/obdh/blob/master/images/jumper-power-supply.png)
+
+| Number | Name  | Description           |
+|--------|-------|-----------------------|
+| 1      | PC104 | VCC source from PC104 |
+| 2      | JTAG  | VCC source from JTAG  |
+
+# Jumper reset source
+
+![Jumper Reset Source](https://github.com/floripasat/obdh/blob/master/images/jumper-reset-source.png)
+
+| Number | Name  | Description                         |
+|--------|-------|-------------------------------------|
+| 1      | JRST  | Reset source from JTAG              |
+| 2      | WDRST | Reset source from external watchdog |
+
+# Debug Connectors
+
+![Debug Connectors](https://github.com/floripasat/obdh/blob/master/images/debug-connectors.png)
+
+**P3**
+
+| Number | Name     | Description          |
+|--------|----------|----------------------|
+| 1      | UART0_TX | Debug serial TX line |
+| 2      | UART0_RX | Debug serial RX line |
+| 3      | WDI_EXT  | Watchdog pulse pin   |
+| 4      | GND      | Ground               |
+
+**P4**
+
+| Number | Name     | Description             |
+|--------|----------|-------------------------|
+| 1      | I2C1_SDA | Imu's Serial data line  |
+| 2      | I2C1_SCL | Imu's Serial clock line |
+
+**P5**
+
+| Number | Name      | Description                |
+|--------|-----------|----------------------------|
+| 1      | SPI1_CLK  | Memories Serial clock line |
+| 2      | SPI1_MISO | Memories Read data line    |
+| 3      | SPI1_MOSI | Memoreis Command data line |
+
+# JTAG
+
+![JTAG](https://github.com/floripasat/obdh/blob/master/images/jtag-interfce.png)
+
+| Number | Name     | Description            |
+|--------|----------|------------------------|
+| 1      | TDO      | Test Data Output       |
+| 2      | VCC_JTAG | 3v3 voltage source     |
+| 3      | TDI      | Test Data Input        |
+| 4      |          |                        |
+| 5      | TMS      | Test Mode Select Input |
+| 6      |          |                        |
+| 7      | TCK      | Test Clock             |
+| 8      | TEST     | Test Pin               |
+| 9      | GND      | Ground                 |
+| 10     |          |                        |
+| 11     | RST      | JTAG Reset             |
+| 12     | UART0_TX | Serial TX              |
+| 13     |          |                        |
+| 14     | UART0_RX | Serial RX              |
+
+
