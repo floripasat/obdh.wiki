@@ -75,7 +75,7 @@ The table below shows the configuration of the 3 SPI (2 using specific hardware 
 |       | MSP430 Interface | Clock Source | Mode   | Length | Phase | Polarity | Endianness | Prescaler | Data Rate | Connect with      |
 |:-----:|:----------------:|:-------:|--------|:------:|:-----:|:--------:|:----------:|:---------:|-----------|-------------------|
 | SPI_0 |      USCI_A0     |  SMCLK  | Master |  8 bits |  High |    Low   |     MSB    |     40    | 400 kbps  | Main Radio        |
-| SPI_1 |      USCI_A1     |  SMCLK  | Master |  8 bits |  High |    Low   |     MSB    |     40    | 400 kbps  | SD card, Memories |
+| SPI_1 |      USCI_A1     |  SMCLK  | Master |  8 bits |  High |    Low   |     MSB    |     40    | 400 kbps  | SD card, Memories, Solar Panels |
 |  SSPI | Made in Software |         | Master |  8 bits |  Low  |    Low   |     MSB    |           | 50 kbps   | Beacon MCU        |
 
 #### UART
