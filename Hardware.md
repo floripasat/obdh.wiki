@@ -77,5 +77,11 @@ To interfaces with the payloads, is used the same I<sup>2</sup>C bus that OBDH s
 
 The Current Sensing module have three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings. And a Current Sense amplifier ([MAX9934TAUA+](http://www.digikey.com/product-detail/en/maxim-integrated/MAX9934TAUA-/MAX9934TAUA--ND/2239130)) for the OBDH total current consumption.
 
+## Power Analysis
+
+The OBDH power budget was splitted on static and dynamic. The static consumption refers to components and features that will be always on or do not change its consumption profile over the time. The dynamic consumption refers to components and features that has a variable consumption, according the satellite status or mission needs. So we can infers that the static budget will be used to estimate the basic/normal operation power consumption and the dynamic budget can be used together to estimate the mean and peak power consumption.
+
+The maximum estimated OBDH static power budget is approximately **0,11W**. Adding the dynamic power budget we get approximately **0,24W** of mean consumption and could reach **2,59W** in a peak. The value used to estimate the batteries capacity must be **0,24W**. The value used to estimate the voltage regulators and the power lines must be **2,59W**.
+
 
 [Back to Top](https://github.com/floripasat/obdh/wiki/Hardware#)
