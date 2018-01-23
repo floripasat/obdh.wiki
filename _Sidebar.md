@@ -19,7 +19,10 @@
 
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
     * [Software Flow](https://github.com/floripasat/obdh/wiki/Software#software-flow)
+    * [Boot](https://github.com/floripasat/obdh/wiki/Software#boot)
+    * [Operating System](https://github.com/floripasat/obdh/wiki/Software#operating-system)
     * [Tasks](https://github.com/floripasat/obdh/wiki/Software#tasks)
+    * [Memory Organization](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization)
     * [Software Diagrams](https://github.com/floripasat/obdh/wiki/Software#software-diagrams)
     * [Software Reference](https://github.com/floripasat/obdh/wiki/Software#software-reference)
 
