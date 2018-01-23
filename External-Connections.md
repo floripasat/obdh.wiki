@@ -21,7 +21,7 @@ The connectors are highlighted in the image below:
 
 # Antenna Deployer
 
-![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/antenna_connector.png)
+![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/obdh_antenna-connector.png)
 
 | Number | Name               | Description                            |
 |:------:|--------------------|----------------------------------------|
@@ -34,7 +34,7 @@ The connectors are highlighted in the image below:
 
 # Jumper power supply source
 
-![Jumper Power Supply](https://github.com/floripasat/obdh/blob/master/images/jumper-power-supply.png)
+![Jumper Power Supply](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_power_supply.png)
 
 | Number | Name  | Description           |
 |--------|-------|-----------------------|
@@ -43,7 +43,7 @@ The connectors are highlighted in the image below:
 
 # Jumper reset source
 
-![Jumper Reset Source](https://github.com/floripasat/obdh/blob/master/images/jumper-reset-source.png)
+![Jumper Reset Source](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_reset_source.png)
 
 | Number | Name  | Description                         |
 |--------|-------|-------------------------------------|
@@ -52,7 +52,7 @@ The connectors are highlighted in the image below:
 
 # Debug Connectors
 
-![Debug Connectors](https://github.com/floripasat/obdh/blob/master/images/debug-connectors.png)
+![Debug Connectors](https://github.com/floripasat/obdh/blob/master/images/obdh_debug-connectors.png)
 
 **P3**
 
@@ -80,7 +80,7 @@ The connectors are highlighted in the image below:
 
 # JTAG
 
-![JTAG](https://github.com/floripasat/obdh/blob/master/images/jtag-interfce.png)
+![JTAG](https://github.com/floripasat/obdh/blob/master/images/obdh_jtag_interface.png)
 
 | Number | Name     | Description            |
 |--------|----------|------------------------|
