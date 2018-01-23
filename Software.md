@@ -156,6 +156,42 @@ Read the 2 on-board IMUs. Each IMU has a 3-axis Accelerometer, 3-axis Gyroscope,
 
 Read the solar panels sensors over a SPI interface. Each solar panel (there are 3 interfaces at all) have an 1-axis gyroscope, a sun sensor and a temperature sensor.
 
+# Non-Volatile memory organization
+
+## Data packet
+**Packets storage scheme**
+The saved data was described in the spreadsheet:
+
+| Data                      | Length [bytes] |
+|---------------------------|----------------|
+| Package requisition flags | 2              |
+| System Status             | 6              |
+| IMU                       | 24             |
+| MSP sensors               | 6              |
+| Systick                   | 4              |
+| Solar Panels              | 12             |
+| Transceiver               | 90             |
+| MSP430 ADC solar panels   | 18             |
+| MSP430 ADC                | 8              |
+| Battery Monitor           | 21             |
+| ADS1248                   | 21             |
+| Task Scheduler            | 1              |
+| Payload Joinville         | 7              |
+| Payload RUSH (UNSW)       | 100            |
+| TOTAL                     | 320            |
+
+The total amount of data is 320 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  blocks size. The read and write operations care about this size. So maintaining the a whole data packet in just 1 block decreases the code complexity. That is, do not break a package between 2 blocks. So, for this reason, as a project decision, the data will be save on the non-volatile memory 1 package per block. Whereas a write frequency of 1Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
+
+    t = (20000000000 / 512) bytes / bytes/s = 3906250 seconds = 45 days 
+
+So, the storage capacity is not a bottleneck, since the data acquisition by the ground segment rarely will be a day without try to communicate and download the data. Once the data was downloaded, the used memory can be overwritten by new data, by a cyclic scheme on memory.
+
+
+
+## Current state
+
+
+
 # Software Diagrams
 
 <insert main flowchart>
