@@ -166,24 +166,23 @@ Read the solar panels sensors over a SPI interface. Each solar panel (there are 
 
 The saved data was described in the spreadsheet:
 
-| Data                      | Length [bytes] |
-|---------------------------|----------------|
-| Package requisition flags | 2              |
-| System Status             | 6              |
-| IMU                       | 24             |
-| MSP sensors               | 6              |
-| Systick                   | 4              |
-| Solar Panels              | 12             |
-| Transceiver               | 90             |
-| MSP430 ADC solar panels   | 18             |
-| MSP430 ADC                | 8              |
-| Battery Monitor           | 21             |
-| ADS1248                   | 21             |
-| Task Scheduler            | 1              |
-| Payload Joinville         | 7              |
-| Payload RUSH (UNSW)       | 100            |
-| TOTAL                     | 320            |
-
+| Data                 | Length [bytes] |
+|----------------------|:--------------:|
+| Packet flags         | 2              |
+| OBDH Status          | 6              |
+| IMU                  | 24             |
+| OBDH Misc            | 6              |
+| OBDH time            | 4              |
+| Solar Panels sensors | 12             |
+| Main radio           | 17             |
+| Solar Panels         | 18             |
+| EPS Misc             | 8              |
+| Battery Monitor      | 21             |
+| Temperatures         | 21             |
+| Task Scheduler       | 1              |
+| Joinville            | 7              |
+| Australia            | 40             |
+| TOTAL                | 187            |
 
 The total amount of data is 320 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  blocks size. The read and write operations care about this size. So maintaining the a whole data packet in just 1 block decreases the code complexity. That is, do not break a package between 2 blocks. So, for this reason, as a project decision, the data will be save on the non-volatile memory 1 package per block. Whereas a write frequency of 1Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
 
