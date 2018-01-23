@@ -56,7 +56,7 @@ The MSP430x6xx family has 3 system clocks: Master Clock (MCLK), Subsytem Master 
 
 ### Serial Interfaces configuration (I<sup>2</sup>C, SPI, UART)
 
-The MSP430x6xx family has 6 Universal Serial Communication Interfaces (USCIs), in hardware, that can be setup to operate as I<sup>2</sup>C, SPI or UART interfaces. Besides that, there is a software implementation of the SPI protocol , allowing to use 1 USCI for something else.
+The OBDH main characteristic is concentrate and manage the data flow. Because of that, the definition of the communication interfaces are a important stage of the cubesat.The MSP430x6xx family has 6 Universal Serial Communication Interfaces (USCIs), in hardware, that can be setup to operate as I<sup>2</sup>C, SPI or UART interfaces. Besides that, there is a software implementation of the SPI protocol , allowing to use 1 USCI for something else.
 
 #### I<sup>2</sup>C
 
@@ -110,6 +110,8 @@ Since resets are expected in the lifetime of any satellite, it is necessary to c
 
 
 # Deploy Antenna
+
+Communicates with the Antenna module and do it deployment. The communication interface with antenna is I2C.
 
 # Operating System
 
