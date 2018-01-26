@@ -14,7 +14,7 @@ The OBDH board is composed by the following main components:
 
 ![OBDH Hardware Topology](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-topology.png)
 
-![OBDH Submodules](https://github.com/floripasat/obdh/blob/master/images/obdh-hw-submodules.png)
+<img src="https://github.com/floripasat/obdh/blob/master/images/obdh-hw-submodules.png">
 
 ## MCU
 
