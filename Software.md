@@ -252,9 +252,17 @@ Along with the operation mode and energy level byte there is a 32-bit unsigned i
 
 # Software Diagrams
 
-<insert main flowchart>
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/antennas_independent_deploy_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/hibernate_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/OBDH_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/restore_time_counter_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/update_reset_flowchart.png)
+![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/verify_deployment_status_flowchart.png)
 
-<insert a flowchart for each task>
 
 # Software Reference
 
