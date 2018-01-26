@@ -111,8 +111,8 @@ Since resets are expected in the lifetime of any satellite, it is necessary to c
 
 # Deploy Antenna
 
-To communicate with Earth, the satellite has a four monopoles antenna, two for VHF(145,9 MHz) and two for UHF(437,9 MHz), that is controlled by OBDH in redundancy with TT&C. The antenna independently communicates with this modules through i2c channels.
-After the hibernation period of 45 minutes, the antenna need to be deployed and estabilish communication with the FloripaSat ground station. So, the OBDH is reponsable for execute the deployment sequece that consistes in arm the system, deploy each monopole, ensure the deployment and report the antenna status.
+To communicate with Earth, the satellite has a four monopoles antenna, two for VHF(145,9 MHz) and two for UHF(437,9 MHz), that is controlled by OBDH in redundancy with TT&C. The antenna opening system independently communicates with this modules through i2c channels.
+After the hibernation period of 45 minutes, the antenna need to be deployed and establish communication with the FloripaSat ground station. So, the OBDH is responsible for execute the deployment sequence that consists in arm the system, deploy each monopole, ensure the deployment and report the antenna status.
 
 # Operating System
 
