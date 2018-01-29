@@ -252,4 +252,4 @@ Along with the operation mode and energy level byte there is a 32-bit unsigned i
 
 # Software Reference
 
-<insert link to site-doxygen>
+<https://www.floripasat.space/docs>
