@@ -250,21 +250,6 @@ There is a 8-bit value that refers to the current operation mode and energy leve
 Along with the operation mode and energy level byte there is a 32-bit unsigned integer value that relates to the time, in minutes, since the system came into the actual state. This value is stored starting from the 5º byte of the Memory Segment C, 4 bytes after the current operation and energy mode address.
 
 
-
-# Software Diagrams
-
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/antennas_independent_deploy_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/hibernate_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/OBDH_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/restore_time_counter_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/update_reset_flowchart.png)
-![](https://github.com/floripasat/obdh/blob/master/images/flowcharts/verify_deployment_status_flowchart.png)
-
-
 # Software Reference
 
 <insert link to site-doxygen>
