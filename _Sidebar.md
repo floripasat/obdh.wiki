@@ -2,6 +2,7 @@
 
 ## Documentation
 
+* [Requirements](https://github.com/floripasat/obdh/wiki/Requirements)
 * [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
     * [MCU](https://github.com/floripasat/obdh/wiki/Hardware#mcu)
     * [Non-volatile memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
@@ -18,13 +19,12 @@
     * [External connections](https://github.com/floripasat/obdh/wiki/External-Connections)
 
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
-    * [Software Flow](https://github.com/floripasat/obdh/wiki/Software#software-flow)
     * [Boot](https://github.com/floripasat/obdh/wiki/Software#boot)
     * [Operating System](https://github.com/floripasat/obdh/wiki/Software#operating-system)
     * [Tasks](https://github.com/floripasat/obdh/wiki/Software#tasks)
     * [Memory Organization](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization)
-    * [Software Diagrams](https://github.com/floripasat/obdh/wiki/Software#software-diagrams)
     * [Software Reference](https://github.com/floripasat/obdh/wiki/Software#software-reference)
+    * [Software Diagrams](https://github.com/floripasat/obdh/wiki/Software-diagrams)
 
 ## Tutorials
 
