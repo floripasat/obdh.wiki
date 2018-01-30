@@ -6,6 +6,8 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 
 <a id="3"/>**The OBDH shall interface with the main radio over SPI protocol (@2 KHz) with an error less than 1%.**
 
+Foi implementado este algoritmo para atender [este requisito](https://github.com/floripasat/obdh/wiki/Requirements#25)
+
 <a id="4"/>**OBDH shall perform measurements of its microcontroller internal temperature (±5% error), at least, at the sample rate of 1 measurement every 10 seconds.**
 
 <a id="5"/>**OBDH shall perform measurements of its microcontroller supply voltage (±2% error), at the sample rate of 1 measurement every 10 seconds.**
