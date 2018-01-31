@@ -8,9 +8,9 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 
 <a id="4"/> 4. OBDH shall perform measurements of its microcontroller internal temperature (±5% error), at least, at the sample rate of 1 measurement every 10 seconds.
 
-<a id="5"/> 5. OBDH shall perform measurements of its microcontroller supply voltage (±2% error), at the sample rate of 1 measurement every 10 seconds.**
+<a id="5"/> 5. OBDH shall perform measurements of its microcontroller supply voltage (±2% error), at the sample rate of 1 measurement every 10 seconds.
 
-<a id="6"/> 6. OBDH shall perform measurements of its supply current (±5% error), at the sample rate of 1 measurement every 10 seconds.**
+<a id="6"/> 6. OBDH shall perform measurements of its supply current (±5% error), at the sample rate of 1 measurement every 10 seconds.
 
 <a id="7"/>7. OBDH shall read IMU data, at least, at the sample rate of 1 measurement every 1 seconds. The accelerometer measure shall have less than 2% error. The gyroscope measure shall have less than 2% error.
 
