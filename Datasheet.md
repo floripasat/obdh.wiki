@@ -32,8 +32,9 @@
 
 # General Characteristics
 
-| Mechanical dimensions (LxWxH) |                 | 94 mm x 90 mm x 12 mm |
+|         Specification         |    Parameter    |         Value         |
 |-------------------------------|-----------------|-----------------------|
+| Mechanical dimensions (LxWxH) |                 | 94 mm x 90 mm x 12 mm |
 | Mass                          |                 | 46 g                  |
 | Operating Temperature         |                 | -40 ºC to +85 ºC      |
 | Thermal Dissipation           |                 | < 100 mW              |
