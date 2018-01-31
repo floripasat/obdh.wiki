@@ -65,7 +65,6 @@ FCC  and IARU regulation.
 
 <a id="29"/> 29. OBDH shall be able to respond to command requests at least a time per second.  
 [Relates to Item 17 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#17) and [Item 18](https://github.com/floripasat/documentation/wiki/System-Requirements#17)
-SSR 17, SSR 18
 
 <a id="30"/> 30. OBDH shall obey to a public command that can shutdown the transmissions for 24 hours. In this mode, the routines can keep doing the same but the downlink transmissions shall be ceased.  
 Compliance with AMSAT/IARU regulations. SSR x.
