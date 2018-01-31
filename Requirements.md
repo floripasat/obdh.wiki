@@ -26,7 +26,7 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 [Relates to Item 9](https://github.com/floripasat/obdh/wiki/Requirements#9) [and 10 of OBDH Requirements.](https://github.com/floripasat/obdh/wiki/Requirements#10)
 
 <a id="12"/> 12. The OBDH shall perform antenna deployment (at least the antenna connected to the main radio), over a I²C interface (@100KHz). The status (deployed or not deployed) shall be verified every time that a reset occurs. When the status is “not deployed” the OBDH shall hibernate for 45 minutes and do the deployment.  
-SSR 19
+[Relates to Item 19 of EPS Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#19)
 
 <a id="13"/> 13. The OBDH shall interface with the EPS module. Over I²C  (@100KHz), as a master node.
 
