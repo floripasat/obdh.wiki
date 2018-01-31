@@ -32,7 +32,7 @@
 
 # General Characteristics
 
-|         Specification         |    Parameter    |         Value         |
+| Specification                 | Parameter       | Value                 |
 |-------------------------------|-----------------|-----------------------|
 | Mechanical dimensions (LxWxH) |                 | 94 mm x 90 mm x 12 mm |
 | Mass                          |                 | 46 g                  |
