@@ -17,13 +17,13 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 <a id="8"/> 8. OBDH shall read Solar Panels sensors, at least, at the sample rate of 1 measurement every 30 seconds. It will read temperature and sun sensors.
 
 <a id="9"/> 9. OBDH shall count the time, in minutes, that it is powered on. Every time that a reset occurs, the seconds counter shall reset, so the counter will just count complete minutes.  
-SSR 5
+[Relates to Item 5 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#5)
 
 <a id="10"/> 10. OBDH shall store all acquired data in a non-volatile memory (the sort of data can be find here). The total memory capacity shall be at least 1 GB. Shall be an alternative non-volatile memory with at least 32MB, that shall be used if the primary stops working.  
-SSR 16
+[Relates to Item 16 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#16)
 
 <a id="11"/> 11. The OBDH shall recover itself from a reset without no losses: do not lose the time counter since power on and the stored data.  
-Relates to OMR 2, OMR 17
+[Relates to Item 2](https://github.com/floripasat/obdh/wiki/Requirements#9) and [17 of OBDH Requirements.](https://github.com/floripasat/obdh/wiki/Requirements#10)
 
 <a id="12"/> 12. The OBDH shall perform antenna deployment (at least the antenna connected to the main radio), over a I²C interface (@100KHz). The status (deployed or not deployed) shall be verified every time that a reset occurs. When the status is “not deployed” the OBDH shall hibernate for 45 minutes and do the deployment.  
 SSR 19
