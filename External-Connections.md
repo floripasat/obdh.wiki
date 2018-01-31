@@ -17,7 +17,26 @@ The connectors are highlighted in the image below:
 
 ![PC104](https://github.com/floripasat/obdh/blob/master/images/OBDH%20-%20PC104.svg)
 
-# Solar Panels
+# Solar Panels interface
+
+In order to measure the temperature of the [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx), the OBDH has connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a [circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing) to measure the solar irradiation intensity through a photodiode present on the solar panels. The image below show the connections of each solar panel:
+
+![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_solar_panels_connector.png)
+
+| **Pin Number** | **Name** | **Description**                |
+|--------|------------------|--------------------------------|
+| 1      | MAGNETORQUER_A0  | Magnetorquer Connection 0      |
+| 2      | MAGNETORQUER_A1  | Magnetorquer Connection 1      |
+| 3      | GND              | Ground                         |
+| 4      | VCC_5V           | 5v Voltage Source              |
+| 5      | GYRO_A_CSn       | Gyroscope Chip Select          |
+| 6      | SPI1_MOSI        | Serial Command Line            |
+| 7      | SUNSEN_A_CATHODE | Photodiode Cathode             |
+| 8      | SUNSEN_A_ANODE   | Photodiode Anode               |
+| 9      | SPI1_CLK         | Serial Clock line              |
+| 10     | SPI1_MISO        | Serial Read Line               |
+| 11     | VCC_3V3          | 3v3 Voltage Source             |
+| 12     | TEMP_A_CSn       | Temperature Sensor Chip Select |
 
 # Antenna Deployer
 
