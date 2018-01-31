@@ -67,8 +67,7 @@ FCC  and IARU regulation.
 [Relates to Item 17 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#17) and [Item 18](https://github.com/floripasat/documentation/wiki/System-Requirements#17)
 
 <a id="30"/> 30. OBDH shall obey to a public command that can shutdown the transmissions for 24 hours. In this mode, the routines can keep doing the same but the downlink transmissions shall be ceased.  
-Compliance with AMSAT/IARU regulations.  
-**SSR X.**
+Compliance with AMSAT/IARU regulations and **SSR X.**
 
 <a id="31"/> 31. OBDH shall be able to keep in shutdown mode until reach 24 hours even if a reset occurs.  
 Compliance with AMSAT/IARU regulations
