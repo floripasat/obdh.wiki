@@ -41,7 +41,7 @@ SSR 10
 
 <a id="18"/> 18. OBDH shall be able to choose between send critical data periodically once per minute, once every 2 minutes or do not send, according the energy level and operation mode.
 
-<a id="19"/> 19. OBDH shall know the predefined expected maximum time that each task should run.
+<a id="OMR-19"/> 19. OBDH shall know the predefined expected maximum time that each task should run.
 
 <a id="20"/> 20. OBDH shall reset a task execution if it exceed its pre-defined maximum execution time.
 
