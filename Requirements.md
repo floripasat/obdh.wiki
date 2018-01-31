@@ -45,8 +45,8 @@ SSR 10
 
 <a id="20"/> 20. OBDH shall reset a task execution if it exceed its pre-defined maximum execution time.
 
-<a id="21"/> 21. OBDH shall change its execution mode based on predefined schemes based on available power.
-SSR 23
+<a id="21"/> 21. OBDH shall change its execution mode based on predefined schemes based on available power.  
+[Relates to Item 22 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#22)
 
 <a id="22"/> 22. The OBDH shall agree with TT&C microcontroller what kind of transmission (Beacon or Telemetry) may be done at a time.
 
@@ -64,6 +64,7 @@ SSR 23
 FCC  and IARU regulation.
 
 <a id="29"/> 29. OBDH shall be able to respond to command requests at least a time per second.  
+[Relates to Item 17 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#17) and [Item 18](https://github.com/floripasat/documentation/wiki/System-Requirements#17)
 SSR 17, SSR 18
 
 <a id="30"/> 30. OBDH shall obey to a public command that can shutdown the transmissions for 24 hours. In this mode, the routines can keep doing the same but the downlink transmissions shall be ceased.  
