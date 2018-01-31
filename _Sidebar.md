@@ -9,7 +9,6 @@
     * [IMU](https://github.com/floripasat/obdh/wiki/Hardware#imu)
     * [Watchdog timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
     * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
-    * [Solar panels interface](https://github.com/floripasat/obdh/wiki/Hardware#solar-panels-interface)
     * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
     * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
     * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
