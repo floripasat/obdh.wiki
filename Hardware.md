@@ -25,7 +25,7 @@ The OBDH uses a SD card and memories IC's. The micro SD Socket is the [Molex 503
 
 ## IMU
 
-The IMU module is composed by two 9 axis inertial measure units for redundant readings. An Invensense [MPU9250](https://store.invensense.com/datasheets/invensense/MPU9250REV1.0.pdf) and a Bosch [BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf). Both of them are connected to the MSP430 through an I<sup>2</sup>C bus.
+The IMU module is composed by two 9 axis inertial measure units for redundant readings. An Invensense [MPU9250](https://store.invensense.com/datasheets/invensense/MPU9250REV1.0.pdf) and a Bosch [BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf). Both have an accelerometer, a gyroscope, and a magnetometer that capture relevant information about the satellite's rotation and the earth's magnetic and gravity fields. These data are transferred to the MSP430 via an I <sup> 2 </ sup> bus and are useful for the Attitude Control and Determination System (ADCS).
 
 ## Voltage Monitor with Watchdog Timer
 
