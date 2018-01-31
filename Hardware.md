@@ -36,27 +36,6 @@ Together with the microcontroller there is an External Voltage Monitor with Watc
 
 The current drivers used are two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)). They control the Magnetorquers from [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx) according ADCS logic control.
 
-## Solar Panels interface
-
-In order to measure the temperature of the [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx), the OBDH has connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a [circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing) to measure the solar irradiation intensity through a photodiode present on the solar panels. The image below show the connections of each solar panel:
-
-![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_solar_panels_connector.png)
-
-| **Pin Number** | **Name** | **Description**                |
-|--------|------------------|--------------------------------|
-| 1      | MAGNETORQUER_A0  | Magnetorquer Connection 0      |
-| 2      | MAGNETORQUER_A1  | Magnetorquer Connection 1      |
-| 3      | GND              | Ground                         |
-| 4      | VCC_5V           | 5v Voltage Source              |
-| 5      | GYRO_A_CSn       | Gyroscope Chip Select          |
-| 6      | SPI1_MOSI        | Serial Command Line            |
-| 7      | SUNSEN_A_CATHODE | Photodiode Cathode             |
-| 8      | SUNSEN_A_ANODE   | Photodiode Anode               |
-| 9      | SPI1_CLK         | Serial Clock line              |
-| 10     | SPI1_MISO        | Serial Read Line               |
-| 11     | VCC_3V3          | 3v3 Voltage Source             |
-| 12     | TEMP_A_CSn       | Temperature Sensor Chip Select |
-
 ## Radio interface
 
 To interface the MSP430 with the [NiceRF's RF4463 radio](http://nicerf.com/product_153_140.html) there are 4 pins that compound the SPI bus (MISO, MOSI, SCLK, CSn) and more 4 GPIOs to monitor interruptions, reset the radio and assume other generic functions. The OBDH controls the regulator, located on EPS board, that supply the radio through another GPIO. All this 9 connections are made over the PC104 connector.
