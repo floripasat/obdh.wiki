@@ -4,24 +4,6 @@ The FloripaSat OBDH (On-Board Data Handling) is one of the 3 boards developed fo
 
 ![OBDH Engineering Model board](https://github.com/floripasat/obdh/blob/master/images/obdh-wiki.png)
 
-## Functionality
-
-* Time tracking (since boot)
-* Antenna Deployment Control
-* Data acquisition:
-    * OBDH Temperature
-    * OBDH Power Bus Voltage and Current
-    * Inertial Measurement Units (embedded on OBDH board)
-    * EPS Module data
-    * Sun sensor (located in the Solar Panels)
-    * Payloads data
-* Data Storage in a Non-volatile memory
-* Receive and process Telecommands from Earth segment
-    * Public commands (read-only)
-    * Restricted commands (read-write/control)
-    * Special hibernate command (Public)
-* Send stored data to Earth segment
-
 For more information about OBDH module please see the pages:
 
 * [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
