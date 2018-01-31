@@ -4,33 +4,31 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 
 <a id="2"/> 2. OBDH shall have a watchdog timer to perform a microcontroller reboot if its main execution stucks for more than 1 second, with 2 more seconds of tolerance.
 
-<a id="3"/>**The OBDH shall interface with the main radio over SPI protocol (@2 KHz) with an error less than 1%.**
+<a id="3"/> 3. The OBDH shall interface with the main radio over SPI protocol (@2 KHz) with an error less than 1%.
 
-Foi implementado este algoritmo para atender [este requisito](https://github.com/floripasat/obdh/wiki/Requirements#25)
+<a id="4"/> 4. OBDH shall perform measurements of its microcontroller internal temperature (±5% error), at least, at the sample rate of 1 measurement every 10 seconds.
 
-<a id="4"/>**OBDH shall perform measurements of its microcontroller internal temperature (±5% error), at least, at the sample rate of 1 measurement every 10 seconds.**
+<a id="5"/> 5. OBDH shall perform measurements of its microcontroller supply voltage (±2% error), at the sample rate of 1 measurement every 10 seconds.**
 
-<a id="5"/>**OBDH shall perform measurements of its microcontroller supply voltage (±2% error), at the sample rate of 1 measurement every 10 seconds.**
+<a id="6"/> 6. OBDH shall perform measurements of its supply current (±5% error), at the sample rate of 1 measurement every 10 seconds.**
 
-<a id="6"/>**OBDH shall perform measurements of its supply current (±5% error), at the sample rate of 1 measurement every 10 seconds.**
+<a id="7"/>7. OBDH shall read IMU data, at least, at the sample rate of 1 measurement every 1 seconds. The accelerometer measure shall have less than 2% error. The gyroscope measure shall have less than 2% error.
 
-<a id="7"/>**OBDH shall read IMU data, at least, at the sample rate of 1 measurement every 1 seconds. The accelerometer measure shall have less than 2% error. The gyroscope measure shall have less than 2% error.**
+<a id="8"/> 8. OBDH shall read Solar Panels sensors, at least, at the sample rate of 1 measurement every 30 seconds. It will read temperature and sun sensors.
 
-<a id="8"/>**OBDH shall read Solar Panels sensors, at least, at the sample rate of 1 measurement every 30 seconds. It will read temperature and sun sensors.**
-
-<a id="9"/>**OBDH shall count the time, in minutes, that it is powered on. Every time that a reset occurs, the seconds counter shall reset, so the counter will just count complete minutes.**
+<a id="9"/> 9. OBDH shall count the time, in minutes, that it is powered on. Every time that a reset occurs, the seconds counter shall reset, so the counter will just count complete minutes.  
 SSR 5
 
-<a id="10"/>**OBDH shall store all acquired data in a non-volatile memory (the sort of data can be find here). The total memory capacity shall be at least 1 GB. Shall be an alternative non-volatile memory with at least 32MB, that shall be used if the primary stops working.**
+<a id="10"/> 10. OBDH shall store all acquired data in a non-volatile memory (the sort of data can be find here). The total memory capacity shall be at least 1 GB. Shall be an alternative non-volatile memory with at least 32MB, that shall be used if the primary stops working.  
 SSR 16
 
-<a id="11"/>**The OBDH shall recover itself from a reset without no losses: do not lose the time counter since power on and the stored data.**
+<a id="11"/> 11. The OBDH shall recover itself from a reset without no losses: do not lose the time counter since power on and the stored data.  
 Relates to OMR 2, OMR 17
 
-<a id="12"/>**The OBDH shall perform antenna deployment (at least the antenna connected to the main radio), over a I²C interface (@100KHz). The status (deployed or not deployed) shall be verified every time that a reset occurs. When the status is “not deployed” the OBDH shall hibernate for 45 minutes and do the deployment.**
+<a id="12"/> 12. The OBDH shall perform antenna deployment (at least the antenna connected to the main radio), over a I²C interface (@100KHz). The status (deployed or not deployed) shall be verified every time that a reset occurs. When the status is “not deployed” the OBDH shall hibernate for 45 minutes and do the deployment.  
 SSR 19
 
-<a id="13"/>**The OBDH shall interface with the EPS module. Over I²C  (@100KHz), as a master node.**
+<a id="13"/> 13. The OBDH shall interface with the EPS module. Over I²C  (@100KHz), as a master node.
 
 <a id="14"/>**The OBDH shall interface with the TT&C microcontroller.**
 
