@@ -11,7 +11,7 @@ To know the seconds and minutes to do:
 * 1 measurement every 1 second of IMU Data;
 * 1 measurement every 30 seconds of Solar Panels.
 
-4. Why store data in a Non-volatile memory? How bigger that should be?
+4. Why store data in a Non-volatile memory? How bigger that should be?  
 Is used for case the primary memory (1 GB) stops working. The size is 32 MB.
 
 5. How do we send data to Ground Stations? 
