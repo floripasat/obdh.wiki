@@ -1,8 +1,8 @@
 The mission FloripaSat I has important requirements for each module. So, the OBDH, to attempt this, has several hardware and software implications. The content below will presents the main necessities, decisions and implementations to the OBDH.  
 
-<a id="1"/>**The OBDH shall interface with at least 3 Solar Panel sensors, in the faces -X,- Y and -Z.**
+<a id="1"/> 1. The OBDH shall interface with at least 3 Solar Panel sensors, in the faces -X,- Y and -Z.
 
-<a id="2"/>**OBDH shall have a watchdog timer to perform a microcontroller reboot if its main execution stucks for more than 1 second, with 2 more seconds of tolerance.**
+<a id="2"/> 2. OBDH shall have a watchdog timer to perform a microcontroller reboot if its main execution stucks for more than 1 second, with 2 more seconds of tolerance.
 
 <a id="3"/>**The OBDH shall interface with the main radio over SPI protocol (@2 KHz) with an error less than 1%.**
 
