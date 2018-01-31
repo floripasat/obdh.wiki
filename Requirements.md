@@ -23,7 +23,7 @@ The mission FloripaSat I has important requirements for each module. So, the OBD
 [Relates to Item 16 of System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements#16)
 
 <a id="11"/> 11. The OBDH shall recover itself from a reset without no losses: do not lose the time counter since power on and the stored data.  
-[Relates to Item 2](https://github.com/floripasat/obdh/wiki/Requirements#9) and [17 of OBDH Requirements.](https://github.com/floripasat/obdh/wiki/Requirements#10)
+[Relates to Item 9](https://github.com/floripasat/obdh/wiki/Requirements#9) [and 10 of OBDH Requirements.](https://github.com/floripasat/obdh/wiki/Requirements#10)
 
 <a id="12"/> 12. The OBDH shall perform antenna deployment (at least the antenna connected to the main radio), over a I²C interface (@100KHz). The status (deployed or not deployed) shall be verified every time that a reset occurs. When the status is “not deployed” the OBDH shall hibernate for 45 minutes and do the deployment.  
 SSR 19
