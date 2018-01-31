@@ -5,7 +5,6 @@ The OBDH board is composed by the following main components:
 * [IMU](https://github.com/floripasat/obdh/wiki/Hardware#imu)
 * [Voltage monitor with watchdog timer](https://github.com/floripasat/obdh/wiki/Hardware#voltage-monitor-with-watchdog-timer)
 * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
-* [Solar panels interface](https://github.com/floripasat/obdh/wiki/Hardware#solar-panels-interface)
 * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
 * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
 * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
