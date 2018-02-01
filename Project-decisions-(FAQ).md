@@ -9,7 +9,7 @@ IMU measure units in 9 axis inertial. Two from each one: accelerometer, gyroscop
 To know the seconds and minutes to do:
 * 1 measurement every 10 seconds of: microcontroller internal temperature, microcontroller supply voltage and supply current;
 * 1 measurement every 1 second of IMU Data;
-* 1 measurement every 30 seconds of Solar Panels.
+* 1 measurement every 30 seconds of Solar Panels.  
 The counter will increment each time that a minute was completed in power on mode and this will stored Forstored in the Memory Segment B of MSP430.
 
 4. Why store data in a Non-volatile memory? How bigger that should be?  
