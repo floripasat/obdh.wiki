@@ -40,6 +40,8 @@ In order to measure the temperature of the [Gomspace's NanoPower P110 solar pane
 
 # Antenna Deployer
 
+As the OBDH is responsible for doing the deploy sequence, an connector has been placed for communicates directly with the antenna's opening system. The connector and the pins are listed below:
+
 ![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/obdh_antenna-connector.png)
 
 | Number | Name               | Description                            |
