@@ -40,7 +40,7 @@ In order to measure the temperature of the [Gomspace's NanoPower P110 solar pane
 
 # Antenna Deployer
 
-As the OBDH is responsible for doing the deploy sequence, an connector has been placed for communicates directly with the antenna's opening system. The connector and the pins are listed below:
+As the OBDH is responsible for deploy the antenna, an connector has been placed for communicates directly with the antenna's opening system. The connector and the pins are listed below:
 
 ![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/obdh_antenna-connector.png)
 
@@ -55,6 +55,8 @@ As the OBDH is responsible for doing the deploy sequence, an connector has been 
 
 # Jumper power supply source
 
+The OBDH can be supplied in two ways, JTAG or PC104, by switching a jumper. This was useful for the development and integration phase. 
+
 ![Jumper Power Supply](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_power_supply.png)
 
 | Number | Name  | Description           |
@@ -63,6 +65,8 @@ As the OBDH is responsible for doing the deploy sequence, an connector has been 
 | 2      | JTAG  | VCC source from JTAG  |
 
 # Jumper reset source
+
+In the same way, the reset source can be switched for JTAG and the external watchdos
 
 ![Jumper Reset Source](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_reset_source.png)
 
