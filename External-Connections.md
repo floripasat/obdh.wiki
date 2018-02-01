@@ -66,7 +66,7 @@ The OBDH can be supplied in two ways, JTAG or PC104, by switching a jumper. This
 
 # Jumper reset source
 
-In the same way, the reset source can be switched for JTAG and the external watchdos
+In the same way, the reset source can be switched for JTAG and the external watchdog.
 
 ![Jumper Reset Source](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_reset_source.png)
 
