@@ -16,9 +16,9 @@ Is used to retain a large amount of data (usually by the entire satellite) and p
 
 5. How do we send data to Ground Stations? 
 
-
-6. Why we are using a RTOS?
+6. Why we are using a RTOS? What is RTOS?
 
 7. Which protocols are used to make the communications with EPS and TT&C?
 
 8. What is a shutdown mode? How it is done?
+Is a public command to cease the **downlink transmissions** for 24 hours. This works when someone send 
