@@ -7,12 +7,12 @@ IMU measure units in 9 axis inertial. Two from each one: accelerometer, gyroscop
 
 3. Why count the time? How we do that?  
 To know the seconds and minutes to do:
-* 1 measurement every 10 seconds of: microcontroller internal temperature, microcontroller supply voltage and suplly current;
+* 1 measurement every 10 seconds of: microcontroller internal temperature, microcontroller supply voltage and supply current;
 * 1 measurement every 1 second of IMU Data;
 * 1 measurement every 30 seconds of Solar Panels.
 
 4. Why store data in a Non-volatile memory? How bigger that should be?  
-Is used for case the primary memory (1 GB) stops working. The size is 32 MB.
+Is used to retain a large amount of data (usually by the entire satellite) and prevent loss in the event of a reboot. The size is 2 GB of SD CARD.
 
 5. How do we send data to Ground Stations? 
 
