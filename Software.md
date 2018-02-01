@@ -147,7 +147,7 @@ To avoid that a reset causes lost of data, the data persistence is made on a non
 
 This task is responsible to trade messages with the EPS module. This communication is done over I<sup>2</sup>C protocol. The purpose of this message could be: sensors data trading, notify to each other about its current status, do handshaking about some necessary shutdown, among others integration commands.
 
-## Beacon interface
+## TTC interface (Beacon)
 
 This task is responsible to trade messages with the Beacon module. This communication is done over SPI protocol, implemented in software. The purpose of the messages could be: send some data to be transmitted along Beacon signal, warn Beacon MCU about a Shutdown command or request antenna usage.
 
