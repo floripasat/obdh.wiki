@@ -7,7 +7,7 @@ The OBDH board is composed by the following main components:
 * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
 * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
 * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
-* [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
+* [Beacon interface](https://github.com/floripasat/obdh/wiki/Hardware#beacon-interface)
 * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
 * [Current sensing circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
 
@@ -43,7 +43,7 @@ To interface the MSP430 with the [NiceRF's RF4463 radio](http://nicerf.com/produ
 
 OBDH is powered by the EPS module, when the energy level is high enough. It is supplied at 3,3 V via PC104 pins. Beyond that, there is an I<sup>2</sup>C bus, also via PC104 pins, to transmit some data generated in EPS to OBDH. This data is stored and part of it is forwarded to send through the Beacon.
 
-## TTC interface
+## Beacon interface
 
 In order to have a connection between the MCUs of OBDH and TTC, there is 4 GPIOs that compound a full duplex bus.
 
