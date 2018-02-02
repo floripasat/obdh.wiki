@@ -1,6 +1,5 @@
- 1. Why have an external Watchdog timer? Why it have a voltage monitor?  
-The Watchdog is to perform a microcontroller reboot to redundant internal Watchdog (besides the MSP430). The reboot through the external Watchdog will happen if the microcontroller main execution exceed 1 second.  
-It have a voltage monitor for the reason that microcontroller can't be less than 2.6 V. This voltage is because the sensors below 2.6 V can read wrong values.
+**1. Why have an external Watchdog timer? Why it have a voltage monitor?**  
+The OBDH has an external Watchdog timer, that cause a reboot if the main execution exceed 1 second, to work in redundancy with the microcontroller one. In addition to this function, the external Watchdog has a voltage monitor to ensure that the OBDH is working above a 2.6V offset. This constraints consists in a strategy to avoid deadlocks (software lock in some code stretch) and ensure correct data interpretations.
 
 2. Why IMU is important and why use 2 of them?   
 This is so important to capture the information about the cubesat's rotation, the gravity and magnetic fields, using accelerometer, gyroscope and magnetometer. Its use 2 for redundant readings. (incluir controle de atitude)
