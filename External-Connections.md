@@ -107,7 +107,7 @@ Debug connectors allow easy access to some communication channels. These spots a
 
 # JTAG
 
-The JTAG interface is the main channel between the OBDH board and the Developer. Using a logic programmer, it is possible to send the software developed in the Code Composer Studio (the texas IDE) to the OBDH microcontroller through this JTAG interface. 
+The JTAG interface is the main channel between the OBDH board and the Developer. Using the Texas Instruments Programmer and Debugger (MSP-FET), it is possible to send the software developed in the Code Composer Studio (the Texas Instruments IDE) to the OBDH microcontroller through this JTAG interface. 
 
 ![JTAG](https://github.com/floripasat/obdh/blob/master/images/obdh_jtag_interface.png)
 
