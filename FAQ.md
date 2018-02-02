@@ -4,7 +4,7 @@ The OBDH has an external Watchdog timer, that cause a reboot if the main executi
 
 **2. Why IMU is important and why use 2 of them?**
 
-The IMU through a accelerometer, a gyroscope and a magnetometer captures important informations about the cubesat's rotation and the earth's gravity and magnetic fields. So, two imu's are used to have redundant readings and ensure accurate data. This data is useful to the Attitude Control and Determination System (ADCS).
+The IMU through an accelerometer, a gyroscope and a magnetometer captures important informations about the cubesat's rotation and the earth's gravity and magnetic fields. So, two imu's are used to have redundant readings and ensure accurate data. This data is useful to the Attitude Control and Determination System (ADCS).
 
 **3. Why store data in a Non-volatile memory? How bigger that should be?**  
 
