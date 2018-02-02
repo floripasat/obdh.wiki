@@ -30,7 +30,7 @@ The OBDH software consists in a initialization (boot, antenna deployment, tasks 
     1. IMU interface
     1. Solar panels interface
     1. EPS interface
-    1. TTC interface
+    1. Beacon interface
     1. Payload 1 interface
     1. Payload 2 interface
 4. Start scheduler
@@ -114,7 +114,7 @@ Since resets are expected in the lifetime of any satellite, it is necessary to c
 
 # Deploy Antenna
 
-To communicate with Earth, the satellite has a four monopoles antenna, two for VHF(145,9 MHz) and two for UHF(437,9 MHz), that is controlled by OBDH in redundancy with TTC. The antenna opening system independently communicates with this modules through i2c channels.
+To communicate with Earth, the satellite has a four monopoles antenna, two for VHF(145,9 MHz) and two for UHF(437,9 MHz), that is controlled by OBDH in redundancy with Beacon. The antenna opening system independently communicates with this modules through i2c channels.
 After the hibernation period of 45 minutes, the antenna need to be deployed and establish communication with the FloripaSat ground station. So, the OBDH is responsible for execute the deployment sequence that consists in arm the system, deploy each monopole, ensure the deployment and report the antenna status. The entire deployment process is described in flowcharts [here](https://github.com/floripasat/obdh/wiki/Software-diagrams#verify-deployment-status).
 
 # Operating System
@@ -150,7 +150,7 @@ To avoid that a reset causes lost of data, the data persistence is made on a non
 
 This task is responsible to trade messages with the EPS module. This communication is done over I<sup>2</sup>C protocol. The purpose of this message could be: sensors data trading, notify to each other about its current status, do handshaking about some necessary shutdown, among others integration commands.
 
-## TTC interface (Beacon)
+## Beacon interface
 
 This task is responsible to trade messages with the Beacon module. This communication is done over SPI protocol, implemented in software. The purpose of the messages could be: send some data to be transmitted along Beacon signal, warn Beacon MCU about a Shutdown command or request antenna usage.
 
