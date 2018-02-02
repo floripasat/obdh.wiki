@@ -12,7 +12,7 @@
     * [Current drivers](https://github.com/floripasat/obdh/wiki/Hardware#current-drivers)
     * [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface)
     * [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface)
-    * [TTC interface](https://github.com/floripasat/obdh/wiki/Hardware#ttc-interface)
+    * [Beacon interface](https://github.com/floripasat/obdh/wiki/Hardware#beacon-interface)
     * [Payloads interface](https://github.com/floripasat/obdh/wiki/Hardware#payloads-interface)
     * [Current sensing circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing)
     * [Power analisys](https://github.com/floripasat/obdh/wiki/Hardware#power-analysis)
