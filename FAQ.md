@@ -8,7 +8,7 @@ The IMU through an accelerometer, a gyroscope and a magnetometer captures import
 
 **3. Why store data in a Non-volatile memory? How bigger that should be?**  
 
-Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data. For more details about de time to overwrite and the OBDH memory size, click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
+Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data. For more details about the time to overwrite and the OBDH memory size, click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 **4. How do we send data to Ground Stations?** 
 
