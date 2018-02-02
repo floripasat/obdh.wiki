@@ -188,7 +188,7 @@ The saved data was described in the spreadsheet:
 | Australia            | 40             |
 | TOTAL                | 187            |
 
-The total amount of data is 320 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  blocks size. The read and write operations care about this size. So maintaining the a whole data packet in just 1 block decreases the code complexity. That is, do not break a package between 2 blocks. So, for this reason, as a project decision, the data will be save on the non-volatile memory 1 package per block. Whereas a write frequency of 1Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
+The total amount of data is 187 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  blocks size. The read and write operations care about this size. So maintaining the a whole data packet in just 1 block decreases the code complexity. That is, do not break a package between 2 blocks. So, for this reason, as a project decision, the data will be save on the non-volatile memory 1 package per block. Whereas a write frequency of 1Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
 
 ![f1]
 
