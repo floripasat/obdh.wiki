@@ -23,23 +23,38 @@ The abstract main flow of OBDH consists in make the boot, assure that the antenn
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/hibernate_flowchart.png" title="">
 
 ## Deploy antennas
+
+### Sequential Deploy
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png" title="">
-independent deploy:
+
+### Independent Deploy
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/antennas_independent_deploy_flowchart.png" title="independent deploy">
 
 ## Create tasks
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png" title="">
 
+# Tasks
 
-# Task
-
+### Beacon task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
+
+### EPS task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/eps_task_flowchart.png" title="">
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
+
+### Housekeeping
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/housekeeping_task.png" title="">
+
+### Imu task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/imu_task_flowchart.png" title="">
+
+### Ground Communication task
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/link_task_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
+
+### Store data task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/store_data_task_flowchart.png" title="">
+
+### Watchdog timer task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/wdt_task_flowchart.png" title="">
 
