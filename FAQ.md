@@ -1,6 +1,6 @@
 **1. Why have an external Watchdog timer? Why it have a voltage monitor?**  
 
-The OBDH has an external Watchdog timer, that cause a reboot if the main execution exceed 1 second, to work in redundancy with the microcontroller one. In addition to this function, the external Watchdog has a voltage monitor to ensure that the OBDH is working above a 2.6V offset. This constraints consists in a strategy to avoid deadlocks (software lock in some code stretch) and ensure correct data interpretations.
+The OBDH has an external Watchdog timer, that cause a reboot if the main execution exceed 1 second, to work in redundancy with the microcontroller one. In addition to this function, the external Watchdog has a voltage monitor to ensure that the OBDH is working above a 2.6V threshold. This constraints consists in a strategy to avoid deadlocks (software lock in some code stretch) and ensure correct data interpretations.
 
 **2. Why IMU is important and why use 2 of them?**
 
