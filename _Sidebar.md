@@ -3,7 +3,7 @@
 ## Documentation
 
 * [Datasheet](https://github.com/floripasat/obdh/wiki/Datasheet)
-* [Requirements](https://github.com/floripasat/obdh/wiki/Requirements)
+* [Project Decisions (FAQ)](https://github.com/floripasat/obdh/wiki/FAQ)
 * [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
     * [MCU](https://github.com/floripasat/obdh/wiki/Hardware#mcu)
     * [Non-volatile memory](https://github.com/floripasat/obdh/wiki/Hardware#non-volatile-memory)
