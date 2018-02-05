@@ -27,7 +27,6 @@ Is a public command to cease the downlink transmissions for 24 hours.The another
 
 **9. Why are we using msp430?**
 
-
 **10. What is OBDH?**
 
 **11. What is OBDH for?**
