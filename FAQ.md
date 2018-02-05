@@ -25,9 +25,8 @@ The FloripaSat team developed a protocol for communications between modules, the
 **8. What is a shutdown mode? How it is done?**  
 Is a public command to cease the downlink transmissions for 24 hours.The another functions and boards don't turn off. This mode start when someone send to satellite the command of shutdown.
 
-**9. Why are we using msp430?**
-
-To work with the satellite, we need to save as much power as we can, because there are times when the satellite dont receive solar light. The msp430 has the capability to run in low power modes, helping to manage the system energy better.
+**9. Why are we using msp430?**  
+To work with the satellite, we need to save as much power as we can, because there are times when the satellite dont receive solar light. The msp430 has the capability to run in low power modes, helping to manage the system energy better. What is more is because MSP430 use  I2C and synchronous SPI to Universal Serial Communication Interface.
 
 
 **10. What is OBDH? What is OBDH for?**  
