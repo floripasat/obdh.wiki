@@ -27,10 +27,9 @@ Is a public command to cease the downlink transmissions for 24 hours.The another
 
 **9. Why are we using msp430?**
 
-**10. What is OBDH?**
+**10. What is OBDH? What is OBDH for?**  
+On-Board Data Handling is one of three board development by FloripaSat CubeSat Mission. Tis module is responsible to sichronyze 
 
-**11. What is OBDH for?**
+**11. How much data can be stored in memory? How many days of data?**
 
-**12. How much data can be stored in memory? How many days of data?**
-
-**13. What failure proof techniques are in OBDH? How they work?**
+**12. What failure proof techniques are in OBDH? How they work?**
