@@ -35,6 +35,6 @@ On-Board Data Handling is one of three board development by FloripaSat CubeSat M
 
 **11. How much data can be stored in memory? How many days of data?**
 
-The OBDH have a SD Card which can stored a 2 GB of data. The data of the system is stored 512 bytes por second on the SD card, this means that over time, the memory will be full in 45 days. For more details about how the memory is organized click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
+The OBDH has a SD Card which can stored a 2 GB of data. The data of the system is stored 512 bytes por second on the SD card, this means that over time, the memory will be full in 45 days. For more details about how the memory is organized click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 **12. What failure proof techniques are in OBDH? How they work?**
