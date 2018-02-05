@@ -22,15 +22,15 @@ A Real Time Operating System(RTOS) is an operating system intended to serve real
 
 The FloripaSat team developed a protocol for communications between modules, the FloripaSat Protocol (FSP). In the both cases, the OBDH module uses the FSP to establish communication. With the TTC is used a SPI channel made by software through GPIO's to communicates with the MCU and a hardware SPI to communicates with the radio. With the EPS an I<sup>2</sup>C channel. Click in the topics for more informations, **FSP**, [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface), [Beacon interface](https://github.com/floripasat/obdh/wiki/Hardware#beacon-interface), [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface) 
 
-8. What is a shutdown mode? How it is done?  
+**8. What is a shutdown mode? How it is done?**
 Is a public command to cease the downlink transmissions for 24 hours. This works when someone send to satellite the command of shutdown.
 
-9. Why are we using msp430?
+**9. Why are we using msp430?**
 
-10. What is OBDH?
+**10. What is OBDH?**
 
-11. What is OBDH for?
+**11. What is OBDH for?**
 
-12. How much data can be stored in memory? How many days of data?
+**12. How much data can be stored in memory? How many days of data?**
 
-13. What failure proof techniques are in OBDH? How they work?
+**13. What failure proof techniques are in OBDH? How they work?**
