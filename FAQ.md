@@ -31,7 +31,7 @@ To work with the satellite, we need to save as much power as we can, because the
 
 
 **10. What is OBDH? What is OBDH for?**  
-On-Board Data Handling is one of three board development by FloripaSat CubeSat Mission. This module is responsible to synchronize actions and data between others modules and Earth segment via Telemetry, Tracking and Comand Module (TT&C)
+On-Board Data Handling is one of three board development by FloripaSat CubeSat Mission. This module is responsible to synchronize actions and data between others modules and Earth segment via Telemetry, Tracking and Comand Module (TT&C). When a command is sent by Earth, the module TTC is resposible to recieve the data and forward to OBDH and than OBDH will send data or take the appropriate action to responsible module. Furthermore, this module storage data in a non-volatile memory. 
 
 **11. How much data can be stored in memory? How many days of data?**
 
