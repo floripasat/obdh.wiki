@@ -11,6 +11,7 @@ For more information about OBDH module please see the pages:
 * [Hardware](https://github.com/floripasat/obdh/wiki/Hardware)
 * [Software](https://github.com/floripasat/obdh/wiki/Software)
 * [Tutorials](https://github.com/floripasat/obdh/wiki/)
+* [FAQ](https://github.com/floripasat/obdh/wiki/FAQ)
 
 
 Visit the [FloripaSat Project site](https://www.floripasat.space)
