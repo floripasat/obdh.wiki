@@ -27,6 +27,9 @@ Is a public command to cease the downlink transmissions for 24 hours.The another
 
 **9. Why are we using msp430?**
 
+To work with the satellite, we need to save as much power as we can, because there are times when the satellite dont receive solar light. The msp430 has the capability to run in low power modes, helping to manage the system energy better.
+
+
 **10. What is OBDH? What is OBDH for?**  
 On-Board Data Handling is one of three board development by FloripaSat CubeSat Mission. Tis module is responsible to sichronyze 
 
