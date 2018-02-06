@@ -4,11 +4,11 @@ The On-Board Data Handling (OBDH) is a subsystem of a satellite which carries an
 
 **2. Why are we using msp430?**  
 
-This family of microcontrollers brings several advantages to the floripasat team when it comes to building a nano satellite. Ultra-low-power design, a robust and flexible system (I2C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG are some of these features that make the MSP430 a good MCU option for the floripasat modules. In addition, these microcontrollers have already been used and validated in space applications, which allows greater reliability for this purpose.
+This family of microcontrollers brings several advantages to the floripasat team when it comes to building a nano satellite. Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG are some of these features that make the MSP430 a good MCU option for the floripasat modules. In addition, these microcontrollers have already been used and validated in space applications, which allows greater reliability for this purpose.
 
 **3. What failure proof techniques are in OBDH? How they work?**
 
-The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and IMU. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted. 
+The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and IMU. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted. Also, using a RTOS improves the reliability, since it has mechanisms to ensure that the timing requirements will be met. As a preventive action, there is a periodic reset that occurs every 12 hours.
 
 <a id="Memory" /> **4. Why store data in a Non-volatile memory? How bigger that should be?**
 
