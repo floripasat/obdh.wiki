@@ -8,6 +8,8 @@ This family of microcontrollers brings several advantages to the floripasat team
 
 **3. What failure proof techniques are in OBDH? How they work?**
 
+The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and imu. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted.
+
 <a id="Memory" /> **4. Why store data in a Non-volatile memory? How bigger that should be?**
 
 Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data. For more details about the time to overwrite and the OBDH memory size, click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
