@@ -1,16 +1,16 @@
-**1. What is OBDH? What is OBDH for?**  
+**1. What is OBDH? What is it for?**  
 
-The On-Board Data Handling (OBDH) is a subsystem of a satellite which carries and stores data. So, the main tasks of the OBDH are to synchronize actions and peripheral readings, save and manage the data collected from the entire satellite and send this data to the TTC. To perform these functions, the OBDH needs some crucial features such as a relative large [non-volatile memory](https://github.com/floripasat/obdh/wiki/FAQ#Memory) to retain the data and a [Real-Time Operating System(RTOS)](https://github.com/floripasat/obdh/wiki/FAQ#RTOS) to synchronize these periodic tasks.
+The On-Board Data Handling (OBDH) is a subsystem of a satellite which carries and stores data. Its main tasks are to synchronize actions and peripheral readings, save and manage the data collected from the entire satellite and send this data to TTC. To perform these functions, OBDH needs some crucial features such as a relative large [non-volatile memory](https://github.com/floripasat/obdh/wiki/FAQ#Memory) to retain the data and a [Real-Time Operating System(RTOS)](https://github.com/floripasat/obdh/wiki/FAQ#RTOS) to synchronize these periodic tasks.
 
 **2. Why are we using msp430?**  
 
 This family of microcontrollers brings several advantages to the Floripasat team when it comes to building a nano satellite. Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG are some of these features that make the MSP430 a good MCU option for the Floripasat modules. In addition, these microcontrollers have already been used and validated in space applications, which allows greater reliability for this purpose.
 
-**3. What failure proof techniques are in OBDH? How they work?**
+**3. What failproof techniques are in OBDH? How do they work?**
 
-The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and IMU. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted. Also, using a RTOS improves the reliability, since it has mechanisms to ensure that the timing requirements will be met. As a preventive action, there is a periodic reset that occurs every 12 hours.
+OBDH's failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and IMU. In software, the Cyclic Redundancy Check (CRC) was adopted in communications between modules for validation of data received and transmitted. Also, using a RTOS improves the reliability, since it has mechanisms to ensure that the timing requirements will be met. As a preventive action, there is a periodic reset that occurs every 12 hours.
 
-<a id="Memory" /> **4. Why store data in a Non-volatile memory? How bigger that should be?**
+<a id="Memory" /> **4. Why store data in a non-volatile memory? How big that should be?**
 
 Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent to ground. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data.
 
