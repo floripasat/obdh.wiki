@@ -8,15 +8,15 @@ This family of microcontrollers brings several advantages to the floripasat team
 
 **3. What failure proof techniques are in OBDH? How they work?**
 
-The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and imu. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted.
+The OBDH failure strategy reflects both in hardware and software to ensure system reliability. At hardware level redundancies were projected on critical resources such as memory, watchdog timer and IMU. In software, the Cyclic redundancy check (CRC) was adopted in communications between modules for validation of data received and transmitted. 
 
 <a id="Memory" /> **4. Why store data in a Non-volatile memory? How bigger that should be?**
 
-Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data.
+Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent to ground. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data.
 
 **5. How much data can be stored in memory? How many days of data?**
 
-The OBDH has a SD Card which can stored a 2 GB (current size, but could be increased) of data, as explaned above. The data of the system is stored in a rate of 1 block (512 bytes) per second, this means that over time, the memory will be full of data in 45 days. For more details about this memory time cycle and how the memory is organized click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
+The OBDH has a SD Card which can stored a 2 GB (current size, but could be increased) of data, as explained above. The data of the system is stored in a rate of 1 block (512 bytes) per second, this means that over time, the memory will be full of data in 45 days. For more details about this memory time cycle and how the memory is organized click [here](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 <a id="RTOS" />**6. What is RTOS? Why we are using a RTOS?**
 
@@ -28,16 +28,16 @@ The OBDH has an external Watchdog timer, that cause a reboot if the main executi
 
 **8. Why IMU is important and why use 2 of them?**
 
-The IMU through an accelerometer, a gyroscope and a magnetometer captures important informations about the cubesat's rotation and the earth's gravity and magnetic fields. So, two IMU's are used to have redundant readings and ensure accurate data. This data is useful to the Attitude Control and Determination System (ADCS).
+The IMU, through an accelerometer, a gyroscope and a magnetometer, captures important informations about the CubeSat's rotation and the earth's gravity and magnetic fields. Furthermore, two IMU's are used to have redundant readings and ensure accurate data. This data is useful to the Attitude Control and Determination System (ADCS).
 
 **9. Which protocols are used to make the communications with EPS and TTC?**
 
-The FloripaSat team developed a protocol for communications between modules, the FloripaSat Protocol (FSP). In the both cases, the OBDH module uses the FSP to establish communication. With the TTC is used a SPI channel made by software through GPIO's to communicates with the MCU and a hardware SPI to communicates with the radio. With the EPS an I<sup>2</sup>C channel. Click in the topics for more informations, **FSP**, [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface), [Beacon interface](https://github.com/floripasat/obdh/wiki/Hardware#beacon-interface), [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface). 
+The FloripaSat team developed a protocol for communications between modules, the FloripaSat Protocol (FSP). In the both cases, the OBDH module uses the FSP to establish communication. With the TTC is used a SPI channel made by software through GPIO's to communicates with the MCU and a hardware SPI to communicates with the radio. With the EPS an I<sup>2</sup>C channel. Click in the topics for more informations, [FSP](https://github.com/floripasat/fsp), [Radio interface](https://github.com/floripasat/obdh/wiki/Hardware#radio-interface), [Beacon interface](https://github.com/floripasat/obdh/wiki/Hardware#beacon-interface), [EPS interface](https://github.com/floripasat/obdh/wiki/Hardware#eps-interface). 
 
 **10. How do OBDH send data to Ground Stations?** 
 
-The OBDH retains all relevant data generated by the cubesat. When this data needs to be sent to the ground station, the module has two options: send through the main radio or send data to the TTC MCU for be sent through the Beacon signal. Through the radio, the last block of data is sent periodically and more data blocks can be sent when requested by the ground station. Over the Beacon, only some data is sent periodically. 
+The OBDH retains all relevant data generated by the CubeSat. When this data needs to be sent to the ground station, the module has two options: send through the main radio or send data to the TTC MCU for be sent through the Beacon signal. Through the radio, the last block of data is sent periodically and more data blocks can be sent when requested by the ground station. Over the Beacon, only some data is sent periodically. 
 
 **11. What is a shutdown mode? How it is done?**  
 
-The shutdown mode is a state when the cubesat cease its transmitions for 24 hours. In this state, the modules continue to operate normally, except for the TTC that does not perform the sending operations. The cubesat enters the shutdown mode when it is requested by a ground station through a public command. This has been done to comply with regulations that seek to reduce possible radio interference caused by excessive and uncontrolled communications.
+The shutdown mode is a state when the CubeSat cease its transmissions for 24 hours. In this state, the modules continue to operate normally, except for the TTC that does not perform the sending operations. The CubeSat enters the shutdown mode when it is requested by a ground station through a public command. This has been done to comply with regulations that seek to reduce possible radio interference caused by excessive and uncontrolled communications.
