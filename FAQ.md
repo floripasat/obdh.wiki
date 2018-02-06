@@ -4,7 +4,7 @@ The On-Board Data Handling (OBDH) is a subsystem of a satellite which carries an
 
 **2. Why are we using msp430?**  
 
-This family of microcontrollers brings several advantages to the floripasat team when it comes to building a nano satellite. Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG are some of these features that make the MSP430 a good MCU option for the floripasat modules. In addition, these microcontrollers have already been used and validated in space applications, which allows greater reliability for this purpose.
+This family of microcontrollers brings several advantages to the Floripasat team when it comes to building a nano satellite. Ultra-low-power design, a robust and flexible system (I<sup>2</sup>C interfaces, SPI, UART, internal flash memory, timers, ADC ...) and a step-by-step debugging interface through JTAG are some of these features that make the MSP430 a good MCU option for the Floripasat modules. In addition, these microcontrollers have already been used and validated in space applications, which allows greater reliability for this purpose.
 
 **3. What failure proof techniques are in OBDH? How they work?**
 
