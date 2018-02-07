@@ -1,10 +1,22 @@
-## Toolchain setup
-1. Download and install Code Composer Studio: http://processors.wiki.ti.com/index.php/Download_CCS. Instructions for Linux environment: http://processors.wiki.ti.com/index.php/Linux_Host_Support_CCSv7
-1. Select package: MSP430 Ultra Low Power MCUs 
-1. After installed, open and update CCSv7: Help->Check for Updates->Select All-> Update.. / Restart
-1. Add the project compiler version: CCS->Help->Install New Software->Work with: All available sites->Disable 'Show only latest version'->Check TI Compiler Updates: MSP430 Compiler Tools 16.6.0 ->Finish/Install/Restart
-1. Clone this repository: https://github.com/floripasat/obdh.git
-1. Import source project into CCSv7: 
-    1. File->Import->Code Composer Studio->CCS Projects
-    1. Select the source folder: obdh/firmware 
-    1. Leave 'Copy projects into workspace' unchecked
+This tutorial is a reference to install and setup the Code Composer Studio (CCS), a necessary tool for use and change the OBDH software. Also, it allows to import and open the project, leaving it ready for use.
+
+### Download
+The CCSv7.0.0 can be downloaded [here](http://processors.wiki.ti.com/index.php/Download_CCS).
+
+### Install
+After downloaded, start the install process. For the OBDH, only the `MSP430 Ultra Low Power MCUs` package is necessary.
+More instructions for Linux environment, click [here](http://processors.wiki.ti.com/index.php/Linux_Host_Support_CCSv7).
+
+### Update
+After finished, open the CCS and follow this steps to update: 
+
+`Help -> Check for Updates -> Select All -> Update.. / Restart`
+
+Next, update the project compiler version: 
+
+`CCS -> Help -> Install New Software -> Work with: All available sites -> Disable 'Show only latest version' -> Check TI Compiler Updates: MSP430 Compiler Tools 16.6.0 -> Finish/Install/Restart`
+
+### Import the OBDH project 
+Clone [this repository](https://github.com/floripasat/obdh.git). After this, import the source project into CCS: 
+
+`File -> Import -> Code Composer Studio -> CCS Projects -> Select the source folder: obdh/firmware -> Leave 'Copy projects into workspace' unchecked / Finish`
