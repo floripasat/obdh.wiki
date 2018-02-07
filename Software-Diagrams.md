@@ -50,10 +50,11 @@ The abstract main flow of OBDH consists in make the boot, assure that the antenn
 ### Ground Communication task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/link_task_flowchart.png" title="">
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
+
 
 ### Store data task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/store_data_task_flowchart.png" title="">
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
 
 ### Watchdog timer task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/wdt_task_flowchart.png" title="">
