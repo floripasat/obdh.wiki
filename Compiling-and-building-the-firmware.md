@@ -2,4 +2,4 @@ This tutorial is a reference to compile, build and flash the firmware of the OBD
 
 In case of power-on through PC104, connect the OBDH board with a [MSP-FET](http://www.ti.com/tool/MSP-FET). Use the [P1 jumper](https://github.com/floripasat/obdh/wiki/External-Connections#jumper-reset-source) in the JTAG position and keep the [P7 jumper](https://github.com/floripasat/obdh/wiki/External-Connections#jumper-power-supply-source) in the PC104 position. After this, plug it in the computer. Otherwise, if the OBDH was power-on through JTAG, this step is alredy done. 
 
-So, with the project opened in the CCS, click in the Debug button (green bug icon) or press F11 to upload the code into the OBDH board.
+Then, with the project opened in the CCS, click in the Debug button (green bug icon) or press F11 to upload the code into the OBDH board.
