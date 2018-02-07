@@ -1,4 +1,4 @@
-The OBDH has a total of 13 connectors:
+OBDH has a total of 13 connectors:
 * 1 for the [PC104 interface](https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution)
 * 3 for [solar panels](https://github.com/floripasat/obdh/wiki/External-Connections#solar-panels-interface) (only the 3 that have magnetorquers, 1 of each axis)
 * 1 for the [antenna deployer](https://github.com/floripasat/obdh/wiki/External-Connections#antenna-deployer)
@@ -13,13 +13,13 @@ The connectors are highlighted in the image below:
 
 
 # PC104
-[PC104](https://pc104.org/hardware-specifications/pc104/) is a bus standard for embedded systems. It specifies dimensions, number of pins, location of holes, electrical characteristics, etc. The OBDH connections over PC104 interface is shown in the figure below:
+[PC104](https://pc104.org/hardware-specifications/pc104/) is a bus standard for embedded systems. It specifies dimensions, number of pins, location of holes, electrical characteristics, etc. OBDH connections over PC104 interface is shown in the figure below:
 
 ![PC104](https://github.com/floripasat/obdh/blob/master/images/OBDH%20-%20PC104.svg)
 
 # Solar Panels interface
 
-In order to measure the temperature of the [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx), the OBDH has connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a [circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing) to measure the solar irradiation intensity through a photodiode present on the solar panels. The image below show the connections of each solar panel:
+In order to measure the temperature of the [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx), OBDH has connection with temperature sensors of 3 panels (in -X, -Y and -Z faces). Together, there is a [circuit](https://github.com/floripasat/obdh/wiki/Hardware#current-sensing) to measure the solar irradiation intensity through a photodiode present on the solar panels. The image below show the connections of each solar panel:
 
 ![](https://github.com/floripasat/obdh/blob/master/images/obdh_v2_3d_solar_panels_connector.png)
 
@@ -40,7 +40,7 @@ In order to measure the temperature of the [Gomspace's NanoPower P110 solar pane
 
 # Antenna Deployer
 
-As the OBDH is responsible for deploy the antenna, an connector has been placed in the board to communicates directly with the antenna's opening system. The connector and the pins are listed below:
+As OBDH is responsible for deploy the antenna, an connector has been placed in the board to communicates directly with the antenna's opening system. The connector and the pins are listed below:
 
 ![Antenna Connector](https://github.com/floripasat/obdh/blob/master/images/obdh_antenna-connector.png)
 
@@ -55,7 +55,7 @@ As the OBDH is responsible for deploy the antenna, an connector has been placed 
 
 # Jumper power supply source
 
-The OBDH can be supplied in two ways, JTAG or PC104, by switching a jumper. This was useful for the development and integration phase. 
+OBDH can be supplied in two ways, JTAG or PC104, by switching a jumper. This was useful for the development and integration phase. 
 
 ![Jumper Power Supply](https://github.com/floripasat/obdh/blob/master/images/obdh_jumper_power_supply.png)
 
@@ -107,7 +107,7 @@ Debug connectors allow easy access to some communication channels. These spots a
 
 # JTAG
 
-The JTAG interface is the main channel between the OBDH board and the Developer. Using the Texas Instruments Programmer and Debugger (MSP-FET), it is possible to send the software developed in the Code Composer Studio (the Texas Instruments IDE) to the OBDH microcontroller through this JTAG interface. 
+The JTAG interface is the main channel between OBDH board and the Developer. Using the Texas Instruments Programmer and Debugger (MSP-FET), it is possible to send the software developed in the Code Composer Studio (the Texas Instruments IDE) to OBDH's microcontroller through this JTAG interface. 
 
 ![JTAG](https://github.com/floripasat/obdh/blob/master/images/obdh_jtag_interface.png)
 
