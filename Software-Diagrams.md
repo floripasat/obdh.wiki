@@ -38,10 +38,12 @@ The complete deployment consists to active the antenna opening sequence for 10 s
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/antennas_independent_deploy_flowchart.png" title="independent deploy">
 
-## Create tasks
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png" title="">
+## Tasks
 
-# Tasks
+### Create tasks
+Using the [FreeRTOS](https://github.com/floripasat/obdh/wiki/Software#operating-system), the tasks are created to include all the module functionalities. So, when the scheduler starts, the OBDH executes all these tasks synchronously. 
+
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png" title="">
 
 ### Beacon task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
