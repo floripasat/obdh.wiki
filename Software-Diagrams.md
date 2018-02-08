@@ -1,28 +1,37 @@
 All flowchart were made in [yEd](https://www.yworks.com/products/yed). The flowchart source files can be found [here](https://github.com/floripasat/obdh/tree/master/firmware/docs).
 
 # Main
+
 The abstract main flow of OBDH consists in make the boot, assure that the antennas are opened, create and start the OS tasks. This can be seen below:  
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/OBDH_flowchart.png" title="">
 
 ## Boot
+
+The boot setups the OBDH functionalities and restores the previous context after a reinitialization.
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png" title="">
 
 ### Setup Hardware
+All hardware components are setuped here for their correct operation.
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png" title="">
 
-### Restore time counter
+### Restore context
+Some data such as time counter and reset information needs to be retrieved for proper OBDH operation and synchronism.
+
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/update_reset_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/restore_time_counter_flowchart.png" title="">
 
-###  Update reset
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/update_reset_flowchart.png" title="">
+## Antenna deployment process
+To deploy the antennas, some steps need to be made, such as a deployment status verification, a security hibernation time, and the deployment of the four antennas.
 
-## Verify deployment status
+### Verify deployment status and hibernation
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/verify_deployment_status_flowchart.png" title="">
-
-## Hibernate
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/hibernate_flowchart.png" title="">
 
-## Deploy antennas
+### Deploy antennas
 
 ### Sequential Deploy
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png" title="">
