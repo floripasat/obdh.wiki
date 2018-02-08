@@ -41,31 +41,40 @@ The complete deployment consists to active the antenna opening sequence for 10 s
 ## Tasks
 
 ### Create tasks
-Using the [FreeRTOS](https://github.com/floripasat/obdh/wiki/Software#operating-system), the tasks are created to include all the module functionalities. So, when the scheduler starts, the OBDH executes all these tasks synchronously. 
+Using the [FreeRTOS](https://github.com/floripasat/obdh/wiki/Software#operating-system), the tasks are created to include all the module functionalities. So, when the scheduler starts, the OBDH executes all these tasks synchronously considering periodicity and priority. Also, some queues and mutexes are created for manage communications and shared resourses between tasks.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png" title="">
 
-### Beacon task
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
-
-### EPS task
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/eps_task_flowchart.png" title="">
-
 ### Housekeeping
+This task is responsable to keep the correct OBDH operation and perform sensor readings.
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/housekeeping_task.png" title="">
 
-### Imu task
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/imu_task_flowchart.png" title="">
+### Store data task
+Considering the OBDH's main feature, storing data, this task manage the data flow and save all relevant data in the memory (SD Card). Then, this task needs to setup and verify the memory status, read the housekeeping task queue, use a mutex for the SPI (shared resource) communications with the memory. 
+
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/store_data_task_flowchart.png" title="">
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
+
+### EPS task
+The interface with the EPS module is done by this task that consists in read data, update the energy level, and send this data to a queue.
+
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/eps_task_flowchart.png" title="">
+
+### Beacon task
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
 
 ### Ground Communication task
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/link_task_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
 
+### Imu task
+Through this task, all the data acquired in the IMU is sent to queue for later storage in memory.
 
-### Store data task
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/store_data_task_flowchart.png" title="">
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/imu_task_flowchart.png" title="">
 
 ### Watchdog timer task
+This task ensures that the internal and external watchdog function properly, i.e. this garantee that the OBDH only reset in the necessary cases, as a deadlock in the software or a wrong voltage supply.
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/wdt_task_flowchart.png" title="">
 
