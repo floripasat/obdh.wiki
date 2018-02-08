@@ -168,7 +168,7 @@ Read the solar panels sensors over a SPI interface. Each solar panel (there are 
 
 ### Packets storage scheme
 
-The saved data was described in the spreadsheet:
+The saved data was described in the table below:
 
 | Data                 | Length [bytes] |
 |----------------------|:--------------:|
