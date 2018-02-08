@@ -24,19 +24,18 @@ Some data such as time counter and reset information needs to be retrieved for p
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/restore_time_counter_flowchart.png" title="">
 
 ## Antenna deployment process
-To deploy the antennas, some steps need to be made, such as a deployment status verification, a security hibernation time, and the deployment of the four antennas.
+To deploy the antennas, some steps need to be made, such as a deployment status verification, a security hibernation time, and the deployment of the four antennas. It is important to note that this process ideally occur only once, i.e. after the hibernation time (45 minutes), the antennas must be deployed and the status verification should block the execution of these steps again.
 
 ### Verify deployment status and hibernation
+Hibernation will work to give a safety space between the FloripaSat satellite and the launching rocket with its payloads. On the other hand, the deployment verification will always run to ensure the correct antenna status (deployed or not). 
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/verify_deployment_status_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/hibernate_flowchart.png" title="">
 
-### Deploy antennas
+### Deployment sequence
+The complete deployment consists to active the antenna opening sequence for 10 seconds. After this, to ensure the correct deployment even in adverse conditions, the OBDH execute another deploy activation for 20 seconds. So, with this two redundant deployments, all the antennas are open and ready to communicate.  
 
-### Sequential Deploy
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/deploy_antennas_flowchart.png" title="">
-
-### Independent Deploy
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/antennas_independent_deploy_flowchart.png" title="independent deploy">
 
 ## Create tasks
