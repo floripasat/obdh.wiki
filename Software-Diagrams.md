@@ -13,7 +13,7 @@ The boot setups the OBDH functionalities and restores the previous context after
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png" title="">
 
 ### Setup Hardware
-All hardware components are setuped here for their correct operation.
+All hardware components and pins are setuped here for their correct operation.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png" title="">
 
@@ -62,9 +62,13 @@ The interface with the EPS module is done by this task that consists in read dat
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/eps_task_flowchart.png" title="">
 
 ### Beacon task
+This task interfaces the OBDH with the Beacon in the TTC module. The functions performed are: send data or a command to the beacon 
+ 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
 
 ### Ground Communication task
+The Ground Communication task perform several functions, being them: in case of a telecommand ("SHUTDOWN", "SEND DATA" and "PING"), decode and execute it, update the power mode, use the antenna mutex and send the periodic data to the radio.
+
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/link_task_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
 
