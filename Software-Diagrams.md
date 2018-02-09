@@ -13,12 +13,12 @@ The boot setups the OBDH functionalities and restores the previous context after
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png" title="">
 
 ### Setup Hardware
-All hardware components and pins are setuped here for their correct operation.
+Several hardware components are setuped here for their correct operation, such as watchgod timers, clocks, serial interfaces and some GPIOs.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png" title="">
 
 ### Restore context
-Some data such as time counter and reset information needs to be retrieved for proper OBDH operation and synchronism.
+The time counter and reset information need to be retrieved for proper OBDH operation. This provides synchronism between the satellite and the ground station and a time print for the generated data.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/update_reset_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/restore_time_counter_flowchart.png" title="">
@@ -46,7 +46,7 @@ Using the [FreeRTOS](https://github.com/floripasat/obdh/wiki/Software#operating-
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/create_tasks_flowchart.png" title="">
 
 ### Housekeeping
-This task is responsable to keep the correct OBDH operation and perform sensor readings.
+This task is responsible to keep the correct OBDH operation, such as manage queues for memory storage and update the time counting, and perform some sensor readings.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/housekeeping_task.png" title="">
 
@@ -57,7 +57,7 @@ Considering the OBDH's main feature, storing data, this task manage the data flo
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" title="">
 
 ### EPS task
-The interface with the EPS module is done by this task that consists in read data, update the energy level, and send this data to a queue.
+The interface with the EPS module is done through this task that consists in read data, update the energy level, and send this data to a queue.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/eps_task_flowchart.png" title="">
 
