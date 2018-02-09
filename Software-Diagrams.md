@@ -13,7 +13,7 @@ The boot setups the OBDH functionalities and restores the previous context after
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/boot_flowchart.png" title="">
 
 ### Setup Hardware
-Several hardware components are setuped here for their correct operation, such as watchgod timers, clocks, serial interfaces and some GPIOs.
+Several hardware components are setuped here for their correct operation, such as watchdod timers, clocks, serial interfaces, ADC and some GPIOs.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/setup_hardware_flowchart.png" title="">
 
