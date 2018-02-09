@@ -115,7 +115,7 @@ Since resets are expected in the lifetime of any satellite, it is necessary to c
 # Deploy Antenna
 
 To communicate with Earth, the satellite has a four monopoles antenna, two for VHF(145,9 MHz) and two for UHF(437,9 MHz), that is controlled by OBDH in redundancy with Beacon. The antenna opening system independently communicates with this modules through i2c channels.
-After the hibernation period of 45 minutes, the antenna need to be deployed and establish communication with the FloripaSat ground station. So, the OBDH is responsible for execute the deployment sequence that consists in arm the system, deploy each monopole, ensure the deployment and report the antenna status. The entire deployment process is described in flowcharts [here](https://github.com/floripasat/obdh/wiki/Software-diagrams#verify-deployment-status).
+After the hibernation period of 45 minutes, the antenna need to be deployed and establish communication with the FloripaSat ground station. So, the OBDH is responsible for execute the deployment sequence that consists in arm the system, deploy each monopole, ensure the deployment and report the antenna status. The entire deployment process is described in flowcharts [here](https://github.com/floripasat/obdh/wiki/Software-diagrams#antenna-deployment-process).
 
 # Operating System
 
@@ -123,7 +123,7 @@ FreeRTOS task scheduler can be setup to work in preemptive or cooperative mode. 
 
 # Tasks
 
-The next subsections describe the functionality and behavior of each OBDH's task. They are arranged in order of priority, in the RTOS context, from highest to lowest. Also, all the tasks are described in flowcharts [here](https://github.com/floripasat/obdh/wiki/Software-diagrams#task).
+The next subsections describe the functionality and behavior of each OBDH's task. They are arranged in order of priority, in the RTOS context, from highest to lowest. Also, all the tasks are described in flowcharts [here](https://github.com/floripasat/obdh/wiki/Software-diagrams#tasks).
 
 ## Reset Watchdog timers
 
