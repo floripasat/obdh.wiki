@@ -67,7 +67,7 @@ This task interfaces the OBDH with the Beacon in the TTC module. The functions p
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/beacon_task.png" title="">
 
 ### Ground Communication task
-The Ground Communication task perform several functions, being them: in case of a telecommand ("SHUTDOWN", "SEND DATA" and "PING"), decode and execute it, update the power mode, use the antenna mutex and send the periodic data to the radio.
+The Ground Communication task perform several functions, being them: in case of a telecommand ("SHUTDOWN", "SEND DATA" or "PING"), decode and execute it, update the power mode, use the antenna mutex and send the periodic data to the radio.
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/link_task_flowchart.png" title="">
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/execute_telecommand_flowchart.png" title="">
