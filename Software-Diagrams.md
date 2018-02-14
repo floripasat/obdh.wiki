@@ -54,7 +54,7 @@ This task is responsible to keep the correct OBDH operation, such as monitoring 
 Considering the OBDH's main feature, storing data, this task manage the data flow and save all relevant data in the memory (SD Card). Then, this task needs to setup and verify the memory status, read data from the task's queues, use a mutex for the SPI (shared resource) communications with the memory. 
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/store_data_task_flowchart.png" width="348" title="">
-<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" width="351" title="">
+<img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/read_and_pack_data_flowchart.png" width="338" title="">
 
 ### EPS task
 The interface with the EPS module is done through this task, which consists of reading data, updating the energy level, and sending this data to a queue.
