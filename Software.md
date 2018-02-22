@@ -172,23 +172,23 @@ The saved data was described in the table below:
 
 | Data                 | Length [bytes] |
 |----------------------|:--------------:|
-| Packet flags         | 2              |
+| Packet Flags         | 2              |
 | OBDH Status          | 6              |
 | IMU                  | 24             |
 | OBDH Misc            | 6              |
-| OBDH time            | 4              |
-| Solar Panels sensors | 12             |
-| Main radio           | 17             |
+| OBDH Uptime          | 4              |
+| Solar Panels Sensors | 12             |
+| Main Radio           | 19             |
 | Solar Panels         | 18             |
 | EPS Misc             | 8              |
 | Battery Monitor      | 21             |
 | Temperatures         | 21             |
 | Task Scheduler       | 1              |
-| Joinville            | 7              |
 | Australia            | 40             |
+| Joinville            | 7              |
 | TOTAL                | 187            |
 
-The total amount of data of 1 packet is 187 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  block size. The read and write operations are done block by block. To avoid future changes in the code if the packet size changes a few. Then, as a project decision, the data will be saved on the non-volatile memory 1 package per block. Whereas a write frequency of 1 Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
+The total amount of data of 1 packet is 189 bytes (at this moment, but it can change some few bytes). Some SD/uSD cards has 512 bytes of data  block size. The read and write operations are done block by block. To avoid future changes in the code if the packet size changes a few. Then, as a project decision, the data will be saved on the non-volatile memory 1 package per block. Whereas a write frequency of 1 Hz (1 package[512 bytes] per second)), in a 2GB memory (current size, but could be increased), the time until fill all the capacity is calculated by:
 
 ![f1]
 
