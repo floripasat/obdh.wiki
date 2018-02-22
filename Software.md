@@ -183,7 +183,7 @@ The saved data was described in the table below:
 | EPS Misc             | 8              |
 | Battery Monitor      | 21             |
 | Temperatures         | 21             |
-| Task Scheduler       | 1              |
+| Energy Level         | 1              |
 | Australia            | 40             |
 | Joinville            | 7              |
 | TOTAL                | 187            |
