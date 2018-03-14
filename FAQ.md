@@ -12,7 +12,7 @@ OBDH's failure strategy reflects both in hardware and software to ensure system 
 
 <a id="Memory" /> **4. Why store data in a non-volatile memory? How big that should be?**
 
-Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial these data be retained until sent to ground. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data.
+Since the main function of the satellite is to capture and send data, a non-volatile memory becomes crucial so that they can be retained until they are sent to ground. Also, it is important to note that the size of this memory infers the amount of data that can be collected. Then, for a correct data storage, OBDH saves the data in memory in a cyclic way, i.e. when there is no more available space, the memory begins to overwrite the older data.
 
 **5. How much data can be stored in memory? How many days of data?**
 
@@ -22,7 +22,7 @@ The OBDH has a SD Card which can stored a 2 GB (current size, but could be incre
 
 A Real Time Operating System(RTOS) is an operating system intended to serve real-time applications that process data as it comes in without buffer delays. The OBDH has a RTOS for synchronize and coordinate its tasks that has several time constraints. In other words, the RTOS ensures that the tasks are executed in specific intervals and manages possible conflicts of resources (peripherals, communication channels and others, ...). For more, click [here](https://github.com/floripasat/obdh/wiki/Software#operating-system).
 
-**7. Why have an external Watchdog timer? Why it have a voltage monitor?**  
+**7. Why have an external Watchdog timer? Why it has a voltage monitor?**  
 
 The OBDH has an external Watchdog timer, that cause a reboot if the main execution exceed 1 second, to work in redundancy with the microcontroller one. In addition to this function, the external Watchdog has a voltage monitor to ensure that the OBDH is working above a 2.6V threshold. This constraints consists in a strategy to avoid deadlocks (software lock in some code stretch) and ensure correct data interpretations.
 
