@@ -49,7 +49,7 @@ In order to have a connection between the MCUs of OBDH and TTC, there is 4 GPIOs
 
 ## Payloads interface
 
-To interfaces with the payloads, is used the same I<sup>2</sup>C bus that OBDH shares with EPS. The OBDH controls the regulator, located on EPS board, that supply the payloads through GPIOs (1 to each payload).
+To interfaces with the payloads, it is used the same I<sup>2</sup>C bus that OBDH shares with EPS. The OBDH controls the regulator, located on the EPS board, that supply the payloads through GPIOs (1 to each payload).
 
 ## Current Sensing
 
