@@ -35,7 +35,7 @@ Together with the microcontroller there is an External Voltage Monitor with Watc
 
 The current drivers used are two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)). They control the Magnetorquers from [Gomspace's NanoPower P110 solar panels](https://gomspace.com/Shop/subsystems/solar-panels/p110-solar-panel.aspx) according ADCS logic control.
 
-## Radio interface
+## Telemetry radio interface
 
 To interface the MSP430 with the [NiceRF's RF4463 radio](http://nicerf.com/product_153_140.html) there are 4 pins that compound the SPI bus (MISO, MOSI, SCLK, CSn) and more 4 GPIOs to monitor interruptions, reset the radio and assume other generic functions. The OBDH controls the regulator, located on EPS board, that supply the radio through another GPIO. All this 9 connections are made over the PC104 connector.
 
