@@ -32,7 +32,7 @@
 
 <a id="1.3.7"/>1.3.7 The GPIO must be set as follows: [click here](https://github.com/floripasat/obdh/wiki/Software#other-gpio-configuration)
 
-####<a id="1.4"/> 1.4 Update the reset counter and reset cause
+#### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
 <a id="1.4.1"/> 1.4.1 
 
