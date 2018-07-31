@@ -8,13 +8,13 @@
 
 ### **Table of Contents**
 
-### [*1. Boost*](https://github.com/floripasat/obdh/wiki/Software#boot)
+### [*1. Boot*](https://github.com/floripasat/obdh/wiki/Software#boot)
 
-### 1. Boost
+### 1. Boot
 
-<a id="1.1"/> 1.1 The Boost routine must be the first routine when the OBDH is turned on.
+<a id="1.1"/> 1.1 The Boot must be the first routine when the OBDH is turned on.
 
-<a id="1.2"/> 1.2 The Boost shall have the following structure [click here](https://github.com/floripasat/obdh/wiki/Software-diagrams#boot)
+<a id="1.2"/> 1.2 The Boot shall have the following structure [click here](https://github.com/floripasat/obdh/wiki/Software-diagrams#boot)
 
 #### <a id="1.3"/> 1.3 Setup Hardware:
 
