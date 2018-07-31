@@ -24,7 +24,7 @@
 
 <a id="1.3.3"/> 1.1.3 The internal and external watchdog timer should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#watchdog-configuration)
 
-<a id="1.3.4"/> 1.1.3 he Clock of the system should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#clocks-configuration)
+<a id="1.3.4"/> 1.1.3 The Clock of the system should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#clocks-configuration)
 
 <a id="1.3.5"/> 1.1.3 The Serial interface should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#serial-interfaces-configuration-i2c-spi-uart)
 
