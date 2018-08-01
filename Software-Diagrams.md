@@ -6,7 +6,7 @@ The abstract main flow of OBDH consists in make the boot, assure that the antenn
 
 <img src="https://github.com/floripasat/obdh/blob/master/images/flowcharts/OBDH_flowchart.png" title="">
 
-<id = "B"> ## Boot
+## <id = "B"> Boot
 
 The boot setups the OBDH functionalities and restores the previous context after a reinitialization.
 
