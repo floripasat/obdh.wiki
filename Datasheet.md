@@ -42,10 +42,10 @@
 | Power Consumption             | Static          | 0.11 W                |
 |                               | Dynamic         | 0.24 W                |
 | Gyroscope                     | Range           | 250 º/s               |
-|                               | ADC Word Length | 12 bits               |
+|                               | ADC Word Length | 16 bits               |
 |                               | Sampling Rate   | 2 samples/s           |
 | Accelerometer                 | Range           | up to 16 G m/s²       |
-|                               | ADC Word Length | 12 bits               |
+|                               | ADC Word Length | 16 bits               |
 |                               | Sampling Rate   | 2 samples/s           |
 | I²C                           | Voltage         | 0 V to 3.3 V          |
 |                               | Bit-Rate        | 100 kbit/s            |
