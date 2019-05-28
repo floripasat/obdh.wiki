@@ -1,4 +1,4 @@
-#### [Home](https://github.com/floripasat/obdh/wiki)
+* [Home](https://github.com/floripasat/obdh/wiki)
 
 ## Documentation
 
@@ -31,5 +31,3 @@
 * [Compiling and building](https://github.com/floripasat/obdh/wiki/Compiling-and-building-the-firmware)
 * [Power-on the module](https://github.com/floripasat/obdh/wiki/Power-on-the-obdh-module)
 * [Sending a telecommand](https://github.com/floripasat/obdh/wiki/Sending-a-telecommand)
-
-Current phase: Engineering Model
